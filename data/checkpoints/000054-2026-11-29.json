@@ -1,0 +1,11 @@
+{
+  "what": "Checkpoint of The People's Watch ledger (The People's Money)",
+  "repository": "https://github.com/Jamie847/peoples-money-watch",
+  "ledger_file": "data/ledger.jsonl",
+  "ledger_entries": 55,
+  "ledger_seq": 54,
+  "ledger_entry_hash": "846117daaa3faf8dd463ab916cd25d18f77e6ae5aa4d371ab61f87111d32d07c",
+  "ledger_file_sha256": "fafe082e8d953b4cb2b56ea6e1aea9a7bef6d86d6617f9377e7f74bf375e0b78",
+  "run_date": "2026-11-29",
+  "how_to_verify": "node scripts/witness.js verify data/checkpoints/000054-2026-11-29.json"
+}
