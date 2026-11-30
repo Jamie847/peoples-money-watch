@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-11-29T14:19:30.865Z",
+  "ran_at": "2026-11-30T14:22:34.044Z",
   "all_caught": true,
   "attacks": [
     {
@@ -24,7 +24,7 @@
       "id": "rewrite-entire-ledger",
       "description": "Rewrite history and re-seal EVERY entry so the chain looks perfect",
       "caught": true,
-      "detail": "chain re-sealed perfectly, but 50 witnessed checkpoint(s) expose it"
+      "detail": "chain re-sealed perfectly, but 51 witnessed checkpoint(s) expose it"
     },
     {
       "id": "edit-frozen-reading",
@@ -64,6 +64,11 @@
     }
   ],
   "ai_ideas": {
-    "error": "HTTP 400"
+    "model": "claude-haiku-5-5",
+    "ideas": [
+      "Replay a previously valid, correctly anchored checkpoint and its matching ledger prefix as if it were the current state, then append new fabricated entries so the chain and anchors still verify while the live feed is ignored.",
+      "Feed the rule computation a government data source that is individually plausible but silently superseded or revised upstream, so the sealed run faithfully records numbers that were later corrected, testing whether provenance captures sourc",
+      "Have a community agent exfiltrate data through its permitted outputs by encoding information in timing, output length, or the ordering of its allowed results, probing whether the no-network sandbox constrains covert channels and not just so"
+    ]
   }
 }
