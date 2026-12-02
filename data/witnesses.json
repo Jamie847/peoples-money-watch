@@ -1279,7 +1279,12 @@
         "rekor_search": "https://search.sigstore.dev/?logIndex=4217724397",
         "verify": "gh attestation verify data/checkpoints/000057-2026-12-02.json --repo Jamie847/peoples-money-watch"
       },
-      "wayback": null
+      "wayback": {
+        "target": "https://raw.githubusercontent.com/Jamie847/peoples-money-watch/0705eb8419113010e25e94cb7e7985c1b09517da/data/checkpoints/000057-2026-12-02.json",
+        "snapshot": "https://web.archive.org/web/20261202142857/https://raw.githubusercontent.com/Jamie847/peoples-money-watch/0705eb8419113010e25e94cb7e7985c1b09517da/data/checkpoints/000057-2026-12-02.json",
+        "lookup": "https://web.archive.org/web/*/https://raw.githubusercontent.com/Jamie847/peoples-money-watch/0705eb8419113010e25e94cb7e7985c1b09517da/data/checkpoints/000057-2026-12-02.json",
+        "status": "saved"
+      }
     }
   ]
 }
