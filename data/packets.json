@@ -14,21 +14,6 @@
     }
   },
   {
-    "id": "SENTINEL-6da3169c75",
-    "type": "SENTINEL",
-    "severity": "review",
-    "title": "Sentinel watch: Secured Overnight Financing Rate (overnight cost of borrowing cash against Treasuries)",
-    "what_happened": "spread over the reserve rate, percentage points: 0.12 (watch 0.1, stress 0.25) as of 2026-12-01.",
-    "what_the_rule_says": "Sentinels only report. Emergency powers need joint certification by the money authority head and the Treasury Secretary (Ch. 8).",
-    "who_decides": "In the design: the money authority head and the Treasury Secretary jointly (emergency clause). In this test run: logged for public review; nothing is executed.",
-    "evidence": {
-      "id": "SOFR",
-      "value": 0.12,
-      "as_of": "2026-12-01",
-      "note": "Funding strain: when overnight Treasury-backed borrowing costs rise well above the rate on reserves, cash is getting scarce (as in September 2019)."
-    }
-  },
-  {
     "id": "REVIEW_INTERPRETATIONS-d4fa154146",
     "type": "REVIEW_INTERPRETATIONS",
     "severity": "info",
