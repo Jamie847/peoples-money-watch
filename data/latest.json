@@ -3,12 +3,12 @@
   "title": "The People's Watch — shadow run of The People's Money rule",
   "disclaimer": "Unofficial shadow run of a candidate design described in The People's Money (Jamie Murray, 2026). It is not the design's formal 18-month rehearsal, executes nothing, and publishes no national issuance figure. Each live reading after the starting quarter uses the rule's inputs exactly as published on its computation date (the starting quarter's prices were read at launch; see interpretation 8); all data are fetched through the St. Louis Fed's FRED/ALFRED; the replay and the sentinels use current (revised) data. Whether the rule would keep prices stable has not been tested. Not financial advice.",
   "run": {
-    "date": "2026-12-03",
-    "started_at": "2026-12-03T14:27:38.859Z",
-    "finished_at": "2026-12-03T14:27:50.064Z",
+    "date": "2026-12-04",
+    "started_at": "2026-12-04T14:21:48.216Z",
+    "finished_at": "2026-12-04T14:21:59.052Z",
     "mode": "live",
-    "ledger_seq": 58,
-    "ledger_hash": "2672ee3bad92e6f8ab3cfc211a10d327363e5b784c9ab1421593e3053016eccf"
+    "ledger_seq": 59,
+    "ledger_hash": "ee56e709cfd5c8df831c8796282fedaa100f4564be70d1287735198ee8e93be8"
   },
   "fred_api": {
     "key_present": true,
@@ -17,8 +17,8 @@
     "not_before": "2026-11-16",
     "via_api": 0,
     "via_csv": 27,
-    "parity_identical": 2,
-    "parity_equivalent": 25,
+    "parity_identical": 1,
+    "parity_equivalent": 26,
     "parity_different": [],
     "csv_check_errors": [],
     "api_errors": [],
@@ -139,11 +139,11 @@
         "method": "decimal-values-v1",
         "series": "CPIAUCSL",
         "start": "1998-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 345,
         "api_sha256": "02342f5759980e724044ba573ff5d672b53b22f32ea2cc4e631182f317b760ac",
         "csv_sha256": "99733bbc0ccafffa1908fc8217f67873cfd3e28f9463789a17d358ff66e4bd7a",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "PCE": {
         "schema": 2,
@@ -151,11 +151,11 @@
         "method": "decimal-values-v1",
         "series": "PCEPI",
         "start": "1998-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 346,
         "api_sha256": "d74be46642cc0fc6040bee188560d82a9f39919b8de104f90048a6051e0e3ac1",
         "csv_sha256": "c4689896467fbd5810ea1bebb34117dd2114a7b19480f168a081d878fd2e5812",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "GDP": {
         "schema": 2,
@@ -163,11 +163,11 @@
         "method": "decimal-values-v1",
         "series": "GDPCA",
         "start": "1980-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 46,
         "api_sha256": "22097abffbe7848e0d8c5794bee67322ad551435594edadc26b389f04c6926e2",
         "csv_sha256": "eb9a798ecd2da13423fd195cb6e247b101126cfa030a763331a8c0b8f50f5244",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "SWAPS": {
         "schema": 2,
@@ -175,11 +175,11 @@
         "method": "decimal-values-v1",
         "series": "SWPT",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
-        "observations": 1039,
-        "api_sha256": "ba491adc9151eb19aea3518fd28c2278acab3d70daeef99a0b82111e4aa592c5",
-        "csv_sha256": "60676751c6e6484edae64b8cdfeb94f79485386381d2f6b0cc6e764d0094d2eb",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1040,
+        "api_sha256": "6c487a511c437a91680765c032bf379b36bf315163fb26d04deb853bcd751414",
+        "csv_sha256": "1e3776663bd435fda688e91653a8131ca8ae556368023eb3be69b10a1b867b1e",
+        "prior_checked_on": "2026-12-03"
       },
       "FIMA_REPO": {
         "schema": 2,
@@ -187,11 +187,11 @@
         "method": "decimal-values-v1",
         "series": "H41RESPPALGTRFNWW",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
-        "observations": 1039,
-        "api_sha256": "8a9a5d7b626c23452d0a6ed2cc36c29ad3e0ef807a2fa97d778e4348bbe8f468",
-        "csv_sha256": "d29f945c97f11b79fcb4d0aceb8034b28bbb4ede59519db20f7c1492c083df85",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1040,
+        "api_sha256": "3043946606269cd0a2da367f79c78525e52a70214d1f5dd489bcff1b8b93aab6",
+        "csv_sha256": "958fdebe520b9b340cd8ec44e26ba50f0e244bf6b49ea7837732dcd1f53841dc",
+        "prior_checked_on": "2026-12-03"
       },
       "FOREIGN_CUSTODY": {
         "schema": 2,
@@ -199,11 +199,11 @@
         "method": "decimal-values-v1",
         "series": "WMTSECL1",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
-        "observations": 1039,
-        "api_sha256": "bec25ddaf7d52eb4d9f78b2c577fe831238e24787509070ce8b03568b2d4da72",
-        "csv_sha256": "b5b972190799d5fece8bef58eaad42513b86564696cbd07af188fa0aa866ef9f",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1040,
+        "api_sha256": "c630d988b58e7190f85e8da1ce1888db700feeccaa480627daf6791d283c79dd",
+        "csv_sha256": "f1b6b372ceb12f86e960e30b1ac08df48cacd6f908a8098739fb6c45a9a92a22",
+        "prior_checked_on": "2026-12-03"
       },
       "DOLLAR_INDEX": {
         "schema": 2,
@@ -211,11 +211,11 @@
         "method": "decimal-values-v1",
         "series": "DTWEXBGS",
         "start": "2006-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 5240,
         "api_sha256": "744122340f2ba642574c48902985681e456af431c87e03331e99dd08fe23985e",
         "csv_sha256": "429e12b4f6b27214324945245225d2bcb877ee31fddc03a33ad6026b9c72c5bf",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "TEN_YEAR": {
         "schema": 2,
@@ -223,11 +223,11 @@
         "method": "decimal-values-v1",
         "series": "DGS10",
         "start": "2019-01-01",
-        "checked_on": "2026-12-03",
-        "observations": 1979,
-        "api_sha256": "3f9c58e8a285fc28b41219e97e4b82ff4dbfcbfe5000610c78ab58804bee5463",
-        "csv_sha256": "2b57808dddc7ad009200dbbed2fa4bca62fe7aafed32b59b207cd85777559d51",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1980,
+        "api_sha256": "54774c8649116cfda52652aa901c97110159249e1070acfe6e8829c8b29440b6",
+        "csv_sha256": "bd206f12fe0b5b0e737035058aedc369129bd475e6b4f0d44b4ef0600e0cba31",
+        "prior_checked_on": "2026-12-03"
       },
       "STRESS_STL": {
         "schema": 2,
@@ -235,11 +235,11 @@
         "method": "decimal-values-v1",
         "series": "STLFSI4",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 1039,
         "api_sha256": "316de331c6b563c5d376cf2e6a4ccc3bb2d68352da03e78f004a0897a1d492fe",
         "csv_sha256": "5606997c2c877adb4f26a6e04967b896d31de70ea7b2a98ec6600f4e298cba51",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "STRESS_CHI": {
         "schema": 2,
@@ -247,11 +247,11 @@
         "method": "decimal-values-v1",
         "series": "NFCI",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 1039,
         "api_sha256": "5c22031c95114f3d07655566554b5d6169e9623e6f7aef11e6c9d7f737a18be0",
         "csv_sha256": "dd1033781332349d9365a57863ef1bd7ff5b7bced449e6b1ebddb8122136dc18",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "BANK_CREDIT": {
         "schema": 2,
@@ -259,11 +259,11 @@
         "method": "decimal-values-v1",
         "series": "TOTLL",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 1038,
         "api_sha256": "4bf15d478afab52ad866e6fe811f054a0b9e1e379994cf3cc2119884d48526f0",
         "csv_sha256": "3a9d9e8f109bacac732fbfa896fba90a75cd7a11f36c037baf01e2370f8a2eea",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "SOFR": {
         "schema": 2,
@@ -271,11 +271,11 @@
         "method": "decimal-values-v1",
         "series": "SOFR",
         "start": "2021-07-01",
-        "checked_on": "2026-12-03",
-        "observations": 1352,
-        "api_sha256": "d07973ca2c5003c4f9dccfbe4128a84828c1ded614d1b1277477faad65e55174",
-        "csv_sha256": "2665919b94b4aebbd03fa4cd616cadf54405d3e01d4595902fa51dee81be38e4",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1353,
+        "api_sha256": "52e5521bdc20211e6242abbef7de1ffb1cfc4dbced8805d06e1defd17f6f25a7",
+        "csv_sha256": "f83555d586724d6b0e190a257815ee20f98dbb10348d88a3653e3c562ec38895",
+        "prior_checked_on": "2026-12-03"
       },
       "IORB": {
         "schema": 2,
@@ -283,11 +283,11 @@
         "method": "decimal-values-v1",
         "series": "IORB",
         "start": "2021-07-01",
-        "checked_on": "2026-12-03",
-        "observations": 1954,
-        "api_sha256": "8f3330740f2038cad70695a4f78e7e7bf644dc6d2dc83a80993db73327b96567",
-        "csv_sha256": "cdff309dbf8af69fc34b353cb9291bceab389eed007b180c4e60653d5cc5cef3",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1955,
+        "api_sha256": "a567f33bfa33ae8ceee2504fa164c7e02dd31df484d8ec1be33e7903f99f5997",
+        "csv_sha256": "e83341893c03d949dda79ed4b50626ac501fa61a8a2bcbf3c3ce42d1254c0cb7",
+        "prior_checked_on": "2026-12-03"
       },
       "RESERVES": {
         "schema": 2,
@@ -295,11 +295,11 @@
         "method": "decimal-values-v1",
         "series": "WRESBAL",
         "start": "2002-12-01",
-        "checked_on": "2026-12-03",
-        "observations": 1250,
-        "api_sha256": "d961f71325b86669730ff4ad253755fef0b4ae2724f854efc43b2187ec678734",
-        "csv_sha256": "4ae225e00245799de6a02d1a70500be6b10f849ce32b5a763e280acc402c3102",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1251,
+        "api_sha256": "d0efaa2b81c6ffbdd595bf0fc68b5564b255baba09874c472d841a84e7f1cd6c",
+        "csv_sha256": "c2923d034cbfca895bcd2a58feb95d8f36085b4d7258f122c80ed97e6cb20d6d",
+        "prior_checked_on": "2026-12-03"
       },
       "TGA": {
         "schema": 2,
@@ -307,11 +307,11 @@
         "method": "decimal-values-v1",
         "series": "WTREGEN",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
-        "observations": 1039,
-        "api_sha256": "14087919ad33b08960a5db6e7514d4237d020b992d4498aeac4abfd65cc5d91d",
-        "csv_sha256": "a8231492642bae1dde1e66d8ee0923df53b821804ad7bc79e23c20d11a20ad40",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1040,
+        "api_sha256": "c79c866f3e26294b7f1d6ecb2056cbc89e20e5ca1213fbc50925ed8690a48f44",
+        "csv_sha256": "4e720481144df84587baab4059a5f618c6bff48182ea62a631b51a4ae1630040",
+        "prior_checked_on": "2026-12-03"
       },
       "ON_RRP": {
         "schema": 2,
@@ -319,11 +319,11 @@
         "method": "decimal-values-v1",
         "series": "RRPONTSYD",
         "start": "2019-01-01",
-        "checked_on": "2026-12-03",
-        "observations": 1976,
-        "api_sha256": "e4eb2b6034746d8dd3428de1c7ef442b1bf31d36f1a70fcf376b9c7034b60932",
-        "csv_sha256": "14e2e9d0c2af731cd86b9f942d967cc6ea6c6ba460a723ddb351645e7af30e9d",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1977,
+        "api_sha256": "defc3b761d4ae0a1c58def25819bd04a8ca42c253f87cca14c23c655836805c1",
+        "csv_sha256": "080fbe47482203ca25668fe41c1923a471d397422bec7b1fd34cd355220c1c7f",
+        "prior_checked_on": "2026-12-03"
       },
       "EXPECT_5Y5Y": {
         "schema": 2,
@@ -331,11 +331,11 @@
         "method": "decimal-values-v1",
         "series": "T5YIFR",
         "start": "2003-01-01",
-        "checked_on": "2026-12-03",
-        "observations": 5983,
-        "api_sha256": "2a144efbb2457166e0c2aacc12cc0667ad6212d2c345bc8c8cd79bd789887c90",
-        "csv_sha256": "51401f1ab6f0ec04ea1d89a5bb4894f742771d66f72a46f2ab83045c4f475379",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 5984,
+        "api_sha256": "d7dd3b06d4ee0f2bd08175461020367a9e29c40e397a961e9e9ae588696d0e5a",
+        "csv_sha256": "463ba51e2e7f39509d8d24e366c6feb65b7839ead791e06d6d755b1787ebc1ad",
+        "prior_checked_on": "2026-12-03"
       },
       "EXPECT_MICH": {
         "schema": 2,
@@ -343,11 +343,11 @@
         "method": "decimal-values-v1",
         "series": "MICH",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 238,
         "api_sha256": "3bef23c67a50f15286cbd1f8b31e3e3c8e0476f0e924bcb47b634c820db73bf6",
         "csv_sha256": "cde358870d6942d9d0662600ac96f7c1c18c556246b684cddb0197126ceb1a9a",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "MEDIAN_CPI": {
         "schema": 2,
@@ -355,31 +355,33 @@
         "method": "decimal-values-v1",
         "series": "MEDCPIM158SFRBCLE",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 238,
         "api_sha256": "a5a342cde18af3755220ddf6e8b38d009c16caec2f7e90e63198fc2abd2fbf33",
         "csv_sha256": "809cde8fb041521164fe6fb9aafae98665c9d6ca406701dfb75a5f2d6936d48a",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "UNEMPLOYMENT": {
-        "schema": 1,
-        "status": "identical",
+        "schema": 2,
+        "status": "equivalent",
+        "method": "decimal-values-v1",
         "series": "UNRATE",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
-        "api_sha256": "8b3c92b016132da7e8a8414facb75fa79b5aaf4e39971e0f02e309429404420a",
-        "csv_sha256": "8b3c92b016132da7e8a8414facb75fa79b5aaf4e39971e0f02e309429404420a",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 238,
+        "api_sha256": "c6d60554e26365ea6198235176e4cab6650694dbebcc9d94f8e33d1eefb46335",
+        "csv_sha256": "c8929f63dea783db8e9aa88e8e591b2e1bc5e3926c34aa2b8ccaf4558f8936a6",
+        "prior_checked_on": "2026-12-03"
       },
       "BASE": {
         "schema": 1,
         "status": "identical",
         "series": "BOGMBASE",
         "start": "1999-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "api_sha256": "1b984bc5aac29993e8a3e044a584cb324d3c0a39ac8e68e4fe0f6701dac150f3",
         "csv_sha256": "1b984bc5aac29993e8a3e044a584cb324d3c0a39ac8e68e4fe0f6701dac150f3",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "CURRENCY": {
         "schema": 2,
@@ -387,11 +389,11 @@
         "method": "decimal-values-v1",
         "series": "WCURCIR",
         "start": "2003-01-01",
-        "checked_on": "2026-12-03",
-        "observations": 1248,
-        "api_sha256": "edc3bd37b77269d965edff5c7d543c04fd9b32d1eba60377e8132fde1e9c24a3",
-        "csv_sha256": "5d0065af14256765da2386969560f9b2769c17156d07aeb8d628caad78cff1ca",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1249,
+        "api_sha256": "f64ce387d20c417d9d5e7338bf08ec4ff0744968be74ffe47504b286418bc36d",
+        "csv_sha256": "6804e8e5a1a193f83b81d57640302905b39edc93b176edd7bc4c12a10385f496",
+        "prior_checked_on": "2026-12-03"
       },
       "NGDP": {
         "schema": 2,
@@ -399,11 +401,11 @@
         "method": "decimal-values-v1",
         "series": "GDP",
         "start": "1999-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 111,
         "api_sha256": "7d1c227ccf5be45991648134b160c2ea0def0155bc3494d216d783975b9393d0",
         "csv_sha256": "9663e6bab2a494ab55299bfb53a523e811acb76a8abe2d1024771ae7c94cc233",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "POPULATION": {
         "schema": 2,
@@ -411,11 +413,11 @@
         "method": "decimal-values-v1",
         "series": "POPTHM",
         "start": "1999-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 334,
         "api_sha256": "7619f62bf8f210a9cde0841671c78f60ed36e716042a8b7263dab057838869c0",
         "csv_sha256": "ebe84dbefd6042e53031cde1a9825ca97367851a6053e29c68a3f73a6c47e257",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "PRODUCTIVITY": {
         "schema": 2,
@@ -423,11 +425,11 @@
         "method": "decimal-values-v1",
         "series": "OPHNFB",
         "start": "1999-01-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 111,
         "api_sha256": "d6a245c116d570cad667ab46d31bbef16d08c1007d58d3ae927e820418ffab4c",
         "csv_sha256": "d1b6196370de1d597771ae63b2f7835a44c5a6dad118985bb8ac88b671b82c63",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "IOER": {
         "schema": 2,
@@ -435,11 +437,11 @@
         "method": "decimal-values-v1",
         "series": "IOER",
         "start": "2008-10-01",
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-04",
         "observations": 4676,
         "api_sha256": "7a5e53b3698038c81ca6cc48cacdd982ade5c36f62a886aa4689bbc33351d541",
         "csv_sha256": "7e00dee924a8e5cc956302ca5aaf802a40341251a248a95d4860960df22e3292",
-        "prior_checked_on": "2026-12-02"
+        "prior_checked_on": "2026-12-03"
       },
       "FED_REMIT": {
         "schema": 2,
@@ -447,11 +449,11 @@
         "method": "decimal-values-v1",
         "series": "RESPPLLOPNWW",
         "start": "2007-01-01",
-        "checked_on": "2026-12-03",
-        "observations": 1039,
-        "api_sha256": "c083e9ecc5f972afce92f49df1615970b45cf15c6d5446971b5cb15f58c6d7a2",
-        "csv_sha256": "0e94a929eea7f0289255e908d472c9b80ed0a55b725c89cd8cdf05c7503a5abd",
-        "prior_checked_on": "2026-12-02"
+        "checked_on": "2026-12-04",
+        "observations": 1040,
+        "api_sha256": "72eeca59cc204cb55d365bdbf3f1e7bad455a3cdf138306c21051cbf68e17e18",
+        "csv_sha256": "590eaaa03867542a0147f89d4bd83f10c7307336acac72ab22adf1d54b44d70b",
+        "prior_checked_on": "2026-12-03"
       }
     }
   },
@@ -2531,19 +2533,19 @@
         "id": "SWAPS",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-11-25; 1039 observations; sha256 60676751c6e6…"
+        "detail": "Latest 2026-12-02; 1040 observations; sha256 1e3776663bd4…"
       },
       {
         "id": "FIMA_REPO",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-11-25; 1039 observations; sha256 d29f945c97f1…"
+        "detail": "Latest 2026-12-02; 1040 observations; sha256 958fdebe520b…"
       },
       {
         "id": "FOREIGN_CUSTODY",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-11-25; 1039 observations; sha256 b5b972190799…"
+        "detail": "Latest 2026-12-02; 1040 observations; sha256 f1b6b372ceb1…"
       },
       {
         "id": "DOLLAR_INDEX",
@@ -2561,7 +2563,7 @@
         "id": "TEN_YEAR",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-12-01; 1979 observations; sha256 2b57808dddc7…"
+        "detail": "Latest 2026-12-02; 1980 observations; sha256 bd206f12fe0b…"
       },
       {
         "id": "STRESS_STL",
@@ -2585,37 +2587,37 @@
         "id": "SOFR",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-12-02; 1352 observations; sha256 2665919b94b4…"
+        "detail": "Latest 2026-12-03; 1353 observations; sha256 f83555d58672…"
       },
       {
         "id": "IORB",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-12-03; 1954 observations; sha256 cdff309dbf8a…"
+        "detail": "Latest 2026-12-04; 1955 observations; sha256 e83341893c03…"
       },
       {
         "id": "RESERVES",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-11-25; 1250 observations; sha256 4ae225e00245…"
+        "detail": "Latest 2026-12-02; 1251 observations; sha256 c2923d034cbf…"
       },
       {
         "id": "TGA",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-11-25; 1039 observations; sha256 a8231492642b…"
+        "detail": "Latest 2026-12-02; 1040 observations; sha256 4e720481144d…"
       },
       {
         "id": "ON_RRP",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-12-02; 1976 observations; sha256 14e2e9d0c2af…"
+        "detail": "Latest 2026-12-03; 1977 observations; sha256 080fbe474822…"
       },
       {
         "id": "EXPECT_5Y5Y",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-12-02; 5983 observations; sha256 51401f1ab6f0…"
+        "detail": "Latest 2026-12-03; 5984 observations; sha256 463ba51e2e7f…"
       },
       {
         "id": "EXPECT_MICH",
@@ -2633,7 +2635,7 @@
         "id": "UNEMPLOYMENT",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-10-01; 237 observations; sha256 8b3c92b01613…"
+        "detail": "Latest 2026-11-01; 238 observations; sha256 c8929f63dea7…"
       },
       {
         "id": "BASE",
@@ -2645,7 +2647,7 @@
         "id": "CURRENCY",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-11-25; 1248 observations; sha256 5d0065af1425…"
+        "detail": "Latest 2026-12-02; 1249 observations; sha256 6804e8e5a1a1…"
       },
       {
         "id": "NGDP",
@@ -2675,7 +2677,7 @@
         "id": "FED_REMIT",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-11-25; 1039 observations; sha256 0e94a929eea7…"
+        "detail": "Latest 2026-12-02; 1040 observations; sha256 590eaaa03867…"
       }
     ],
     "index_agreement": {
@@ -2692,12 +2694,12 @@
           "id": "SWAPS",
           "title": "Central bank liquidity swaps outstanding, Wednesday level",
           "agency": "Federal Reserve Board (H.4.1)",
-          "as_of": "2026-11-25",
-          "latest": 145,
+          "as_of": "2026-12-02",
+          "latest": 118,
           "units": "millions of dollars",
           "metric": "level_billions",
           "metric_label": "outstanding, $ billions",
-          "value": 0.145,
+          "value": 0.118,
           "watch": 10,
           "stress": 50,
           "direction": "up",
@@ -2721,12 +2723,12 @@
           "id": "FIMA_REPO",
           "title": "Repurchase agreements with foreign official accounts (FIMA repo), Wednesday level",
           "agency": "Federal Reserve Board (H.4.1)",
-          "as_of": "2026-11-25",
-          "latest": 1,
+          "as_of": "2026-12-02",
+          "latest": 0,
           "units": "millions of dollars",
           "metric": "level_billions",
           "metric_label": "outstanding, $ billions",
-          "value": 0.001,
+          "value": 0,
           "watch": 1,
           "stress": 10,
           "direction": "up",
@@ -2746,12 +2748,12 @@
           "id": "FOREIGN_CUSTODY",
           "title": "Marketable Treasury securities held in custody for foreign official and international accounts",
           "agency": "Federal Reserve Board (H.4.1)",
-          "as_of": "2026-11-25",
-          "latest": 2543541,
+          "as_of": "2026-12-02",
+          "latest": 2528067,
           "units": "millions of dollars",
           "metric": "pct_change_13w",
           "metric_label": "13-week change, %",
-          "value": -2.742,
+          "value": -2.813,
           "watch": -3,
           "stress": -4.5,
           "direction": "down",
@@ -2893,12 +2895,12 @@
           "id": "TEN_YEAR",
           "title": "10-year Treasury constant-maturity yield",
           "agency": "Federal Reserve Board (H.15)",
-          "as_of": "2026-12-01",
-          "latest": 5.06,
+          "as_of": "2026-12-02",
+          "latest": 5.07,
           "units": "percent",
           "metric": "change_vs_epoch_pp",
           "metric_label": "change since shadow-run start, points",
-          "value": 0.638,
+          "value": 0.648,
           "watch": 1.5,
           "stress": 3,
           "direction": "up",
@@ -2915,12 +2917,12 @@
           "id": "SOFR",
           "title": "Secured Overnight Financing Rate (overnight cost of borrowing cash against Treasuries)",
           "agency": "Federal Reserve Bank of New York",
-          "as_of": "2026-12-02",
-          "latest": 3.99,
+          "as_of": "2026-12-03",
+          "latest": 3.93,
           "units": "percent",
           "metric": "spread_vs",
           "metric_label": "spread over the reserve rate, percentage points",
-          "value": 0.09,
+          "value": 0.03,
           "watch": 0.1,
           "stress": 0.25,
           "direction": "up",
@@ -2940,12 +2942,12 @@
           "id": "RESERVES",
           "title": "Bank reserve balances at the Federal Reserve, week average",
           "agency": "Federal Reserve Board (H.4.1)",
-          "as_of": "2026-11-25",
-          "latest": 2963667,
+          "as_of": "2026-12-02",
+          "latest": 2905422,
           "units": "millions of dollars",
           "metric": "level_billions",
           "metric_label": "outstanding, $ billions",
-          "value": 2963.667,
+          "value": 2905.422,
           "watch": null,
           "stress": null,
           "direction": "up",
@@ -2957,12 +2959,12 @@
           "id": "TGA",
           "title": "Treasury General Account (the Treasury's cash balance at the Fed), week average",
           "agency": "Federal Reserve Board (H.4.1)",
-          "as_of": "2026-11-25",
-          "latest": 902038,
+          "as_of": "2026-12-02",
+          "latest": 962700,
           "units": "millions of dollars",
           "metric": "level_billions",
           "metric_label": "outstanding, $ billions",
-          "value": 902.038,
+          "value": 962.7,
           "watch": null,
           "stress": null,
           "direction": "up",
@@ -2974,12 +2976,12 @@
           "id": "ON_RRP",
           "title": "Overnight reverse repo with the Fed (cash parked by money funds)",
           "agency": "Federal Reserve Bank of New York",
-          "as_of": "2026-12-02",
-          "latest": 0.876,
+          "as_of": "2026-12-03",
+          "latest": 0.94,
           "units": "billions of dollars",
           "metric": "level",
           "metric_label": "latest level",
-          "value": 0.876,
+          "value": 0.94,
           "watch": null,
           "stress": null,
           "direction": "up",
@@ -2991,12 +2993,12 @@
           "id": "EXPECT_5Y5Y",
           "title": "Market inflation expectation for the five years starting five years from now",
           "agency": "Federal Reserve Bank of St. Louis (from Treasury yields)",
-          "as_of": "2026-12-02",
-          "latest": 2.13,
+          "as_of": "2026-12-03",
+          "latest": 2.11,
           "units": "percent a year",
           "metric": "level",
           "metric_label": "latest level",
-          "value": 2.13,
+          "value": 2.11,
           "watch": 3,
           "stress": 3.5,
           "direction": "up",
@@ -3048,12 +3050,12 @@
           "id": "UNEMPLOYMENT",
           "title": "Unemployment rate (the book's goal includes supporting employment)",
           "agency": "Bureau of Labor Statistics",
-          "as_of": "2026-10-01",
-          "latest": 4.1,
+          "as_of": "2026-11-01",
+          "latest": 4,
           "units": "percent",
           "metric": "level",
           "metric_label": "latest level",
-          "value": 4.1,
+          "value": 4,
           "watch": null,
           "stress": null,
           "direction": "up",
@@ -3065,9 +3067,9 @@
     }
   },
   "community": {
-    "ran_at": "2026-12-03T14:27:38.577Z",
+    "ran_at": "2026-12-04T14:21:47.964Z",
     "isolated": true,
-    "context_sha256": "7bb8536368686264219f3204012de35aef93fce16c94f11331d2e68e2e7a9a96",
+    "context_sha256": "ecfb852187fddaed8d20555c037bd3fe5aa3a638ab4a355e54c984cd11f6b40a",
     "agents": [
       {
         "id": "purchasing-power-clock",
@@ -3076,7 +3078,7 @@
         "role": "analyst",
         "description": "Shows what a dollar saved at past dates buys today, from the published CPI-U. Facts only, no forecasts. A template for contributors.",
         "homepage": null,
-        "duration_ms": 51,
+        "duration_ms": 40,
         "isolated": true,
         "report": {
           "status": "info",
@@ -3106,7 +3108,7 @@
   },
   "recomputes": [],
   "redteam": {
-    "ran_at": "2026-12-03T14:27:38.808Z",
+    "ran_at": "2026-12-04T14:21:48.176Z",
     "all_caught": true,
     "attacks": [
       {
@@ -3131,7 +3133,7 @@
         "id": "rewrite-entire-ledger",
         "description": "Rewrite history and re-seal EVERY entry so the chain looks perfect",
         "caught": true,
-        "detail": "chain re-sealed perfectly, but 54 witnessed checkpoint(s) expose it"
+        "detail": "chain re-sealed perfectly, but 55 witnessed checkpoint(s) expose it"
       },
       {
         "id": "edit-frozen-reading",
@@ -3182,10 +3184,10 @@
   "backstop_proposal": {
     "status": "proposal-pending-review",
     "available": true,
-    "as_of": "2026-11-25",
-    "cap_billions": 508.7,
-    "usage_billions": 0.146,
-    "utilization_pct": 0.029,
+    "as_of": "2026-12-02",
+    "cap_billions": 505.6,
+    "usage_billions": 0.118,
+    "utilization_pct": 0.023,
     "taper_would_pause": false,
     "taper_years": 5,
     "sunset_years": 5,
@@ -3279,7 +3281,7 @@
       {
         "name": "ledger-chain",
         "status": "ok",
-        "detail": "59 entries; head 2672ee3bad92e6f8…"
+        "detail": "60 entries; head ee56e709cfd5c8df…"
       },
       {
         "name": "input-fingerprints",
@@ -3505,7 +3507,7 @@
       "group": "Reporters",
       "name": "Reporter (AI)",
       "job": "Explain the run in plain words; every number checked.",
-      "status": "ok"
+      "status": "warn"
     },
     {
       "tier": 7,
@@ -3575,10 +3577,10 @@
       "title": "Central bank liquidity swaps outstanding, Wednesday level",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SWPT&cosd=2007-01-01",
       "file": "data/inputs/SWAPS.csv",
-      "sha256": "60676751c6e6484edae64b8cdfeb94f79485386381d2f6b0cc6e764d0094d2eb",
+      "sha256": "1e3776663bd435fda688e91653a8131ca8ae556368023eb3be69b10a1b867b1e",
       "last": {
-        "date": "2026-11-25",
-        "value": 145
+        "date": "2026-12-02",
+        "value": 118
       },
       "ok": true,
       "error": null
@@ -3590,10 +3592,10 @@
       "title": "Repurchase agreements with foreign official accounts (FIMA repo), Wednesday level",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=H41RESPPALGTRFNWW&cosd=2007-01-01",
       "file": "data/inputs/FIMA_REPO.csv",
-      "sha256": "d29f945c97f11b79fcb4d0aceb8034b28bbb4ede59519db20f7c1492c083df85",
+      "sha256": "958fdebe520b9b340cd8ec44e26ba50f0e244bf6b49ea7837732dcd1f53841dc",
       "last": {
-        "date": "2026-11-25",
-        "value": 1
+        "date": "2026-12-02",
+        "value": 0
       },
       "ok": true,
       "error": null
@@ -3605,10 +3607,10 @@
       "title": "Marketable Treasury securities held in custody for foreign official and international accounts",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WMTSECL1&cosd=2007-01-01",
       "file": "data/inputs/FOREIGN_CUSTODY.csv",
-      "sha256": "b5b972190799d5fece8bef58eaad42513b86564696cbd07af188fa0aa866ef9f",
+      "sha256": "f1b6b372ceb12f86e960e30b1ac08df48cacd6f908a8098739fb6c45a9a92a22",
       "last": {
-        "date": "2026-11-25",
-        "value": 2543541
+        "date": "2026-12-02",
+        "value": 2528067
       },
       "ok": true,
       "error": null
@@ -3650,10 +3652,10 @@
       "title": "10-year Treasury constant-maturity yield",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2019-01-01",
       "file": "data/inputs/TEN_YEAR.csv",
-      "sha256": "2b57808dddc7ad009200dbbed2fa4bca62fe7aafed32b59b207cd85777559d51",
+      "sha256": "bd206f12fe0b5b0e737035058aedc369129bd475e6b4f0d44b4ef0600e0cba31",
       "last": {
-        "date": "2026-12-01",
-        "value": 5.06
+        "date": "2026-12-02",
+        "value": 5.07
       },
       "ok": true,
       "error": null
@@ -3710,10 +3712,10 @@
       "title": "Secured Overnight Financing Rate (overnight cost of borrowing cash against Treasuries)",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2021-07-01",
       "file": "data/inputs/SOFR.csv",
-      "sha256": "2665919b94b4aebbd03fa4cd616cadf54405d3e01d4595902fa51dee81be38e4",
+      "sha256": "f83555d586724d6b0e190a257815ee20f98dbb10348d88a3653e3c562ec38895",
       "last": {
-        "date": "2026-12-02",
-        "value": 3.99
+        "date": "2026-12-03",
+        "value": 3.93
       },
       "ok": true,
       "error": null
@@ -3725,9 +3727,9 @@
       "title": "Interest rate the Fed pays on bank reserves (IORB)",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2021-07-01",
       "file": "data/inputs/IORB.csv",
-      "sha256": "cdff309dbf8af69fc34b353cb9291bceab389eed007b180c4e60653d5cc5cef3",
+      "sha256": "e83341893c03d949dda79ed4b50626ac501fa61a8a2bcbf3c3ce42d1254c0cb7",
       "last": {
-        "date": "2026-12-03",
+        "date": "2026-12-04",
         "value": 3.9
       },
       "ok": true,
@@ -3740,10 +3742,10 @@
       "title": "Bank reserve balances at the Federal Reserve, week average",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL&cosd=2002-12-01",
       "file": "data/inputs/RESERVES.csv",
-      "sha256": "4ae225e00245799de6a02d1a70500be6b10f849ce32b5a763e280acc402c3102",
+      "sha256": "c2923d034cbfca895bcd2a58feb95d8f36085b4d7258f122c80ed97e6cb20d6d",
       "last": {
-        "date": "2026-11-25",
-        "value": 2963667
+        "date": "2026-12-02",
+        "value": 2905422
       },
       "ok": true,
       "error": null
@@ -3755,10 +3757,10 @@
       "title": "Treasury General Account (the Treasury's cash balance at the Fed), week average",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN&cosd=2007-01-01",
       "file": "data/inputs/TGA.csv",
-      "sha256": "a8231492642bae1dde1e66d8ee0923df53b821804ad7bc79e23c20d11a20ad40",
+      "sha256": "4e720481144df84587baab4059a5f618c6bff48182ea62a631b51a4ae1630040",
       "last": {
-        "date": "2026-11-25",
-        "value": 902038
+        "date": "2026-12-02",
+        "value": 962700
       },
       "ok": true,
       "error": null
@@ -3770,10 +3772,10 @@
       "title": "Overnight reverse repo with the Fed (cash parked by money funds)",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD&cosd=2019-01-01",
       "file": "data/inputs/ON_RRP.csv",
-      "sha256": "14e2e9d0c2af731cd86b9f942d967cc6ea6c6ba460a723ddb351645e7af30e9d",
+      "sha256": "080fbe47482203ca25668fe41c1923a471d397422bec7b1fd34cd355220c1c7f",
       "last": {
-        "date": "2026-12-02",
-        "value": 0.876
+        "date": "2026-12-03",
+        "value": 0.94
       },
       "ok": true,
       "error": null
@@ -3785,10 +3787,10 @@
       "title": "Market inflation expectation for the five years starting five years from now",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIFR&cosd=2003-01-01",
       "file": "data/inputs/EXPECT_5Y5Y.csv",
-      "sha256": "51401f1ab6f0ec04ea1d89a5bb4894f742771d66f72a46f2ab83045c4f475379",
+      "sha256": "463ba51e2e7f39509d8d24e366c6feb65b7839ead791e06d6d755b1787ebc1ad",
       "last": {
-        "date": "2026-12-02",
-        "value": 2.13
+        "date": "2026-12-03",
+        "value": 2.11
       },
       "ok": true,
       "error": null
@@ -3830,10 +3832,10 @@
       "title": "Unemployment rate (the book's goal includes supporting employment)",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2007-01-01",
       "file": "data/inputs/UNEMPLOYMENT.csv",
-      "sha256": "8b3c92b016132da7e8a8414facb75fa79b5aaf4e39971e0f02e309429404420a",
+      "sha256": "c8929f63dea783db8e9aa88e8e591b2e1bc5e3926c34aa2b8ccaf4558f8936a6",
       "last": {
-        "date": "2026-10-01",
-        "value": 4.1
+        "date": "2026-11-01",
+        "value": 4
       },
       "ok": true,
       "error": null
@@ -3860,10 +3862,10 @@
       "title": "Currency in circulation (Wednesday level)",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WCURCIR&cosd=2003-01-01",
       "file": "data/inputs/CURRENCY.csv",
-      "sha256": "5d0065af14256765da2386969560f9b2769c17156d07aeb8d628caad78cff1ca",
+      "sha256": "6804e8e5a1a193f83b81d57640302905b39edc93b176edd7bc4c12a10385f496",
       "last": {
-        "date": "2026-11-25",
-        "value": 2503651
+        "date": "2026-12-02",
+        "value": 2515845
       },
       "ok": true,
       "error": null
@@ -3935,41 +3937,24 @@
       "title": "Earnings remittances due to the Treasury (negative = the Fed's deferred asset, i.e. losses not yet recouped)",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RESPPLLOPNWW&cosd=2007-01-01",
       "file": "data/inputs/FED_REMIT.csv",
-      "sha256": "0e94a929eea7f0289255e908d472c9b80ed0a55b725c89cd8cdf05c7503a5abd",
+      "sha256": "590eaaa03867542a0147f89d4bd83f10c7307336acac72ab22adf1d54b44d70b",
       "last": {
-        "date": "2026-11-25",
-        "value": -229934
+        "date": "2026-12-02",
+        "value": -230031
       },
       "ok": true,
       "error": null
     }
   ],
   "report": {
-    "source": "ai",
+    "source": "template",
+    "reason": "Reporter error: Anthropic API HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
     "model": "claude-haiku-5-5",
-    "verified": true,
-    "usage": {
-      "input_tokens": 1798,
-      "cache_creation_input_tokens": 0,
-      "cache_read_input_tokens": 0,
-      "cache_creation": {
-        "ephemeral_5m_input_tokens": 0,
-        "ephemeral_1h_input_tokens": 0
-      },
-      "output_tokens": 343,
-      "output_tokens_details": {
-        "thinking_tokens": 0
-      },
-      "service_tier": "standard",
-      "inference_geo": "global",
-      "speed": "standard"
-    },
-    "headline": "Three calculators agree this quarter: no brake needed, price gap stays small",
+    "headline": "Rule allows 2.23% path growth for 2026-Q3; brake off",
     "paragraphs": [
-      "This is an unofficial shadow run of The People's Money rule, called The People's Watch. Nothing is executed, and no real money or official rule changes.",
-      "For 2026-Q3, all three separate calculators agree. The estimated real growth trend is 2.47%, and the allowed growth path is 2.23% per year, which is a step of 0.553% per quarter. The gap between the two price measures is 0.47 log points. Think of log points as a small gauge reading. The brake is off because it is not needed this quarter.",
-      "Market stress readings are calm, both at home and abroad. Think of these readings like a thermometer in a room: they show the room is not overheating right now.",
-      "The next computation is set for 2027-02-15, using data for 2026-Q4. One item is still open: the two price indexes disagree, and the size of that gap is not yet recorded. Nothing here shows the design works; the tests of whether it steadies prices have not been run."
+      "For 2026-Q3, the rule measured prices 0.47 log points above its flat target and long-run real growth of 2.47% a year. So it would let the path for public money grow at 2.23% a year. Three separately written calculators agreed.",
+      "The brake is off. Brake not needed. The next computation, for 2026-Q4, is due on 2027-02-15.",
+      "Global dollar watch: calm. Home financial stress: calm. This is an unofficial shadow run: nothing is executed, and no dollar issuance figure is published."
     ]
   },
   "head_to_head": {
@@ -3989,8 +3974,8 @@
       "prices_12m_pct": 3.8,
       "prices_as_of": "2026-10-01",
       "fed_rate_on_reserves_pct": 3.9,
-      "deferred_asset_b": 229.9,
-      "deferred_as_of": "2026-11-25"
+      "deferred_asset_b": 230,
+      "deferred_as_of": "2026-12-02"
     },
     "starts": [
       {
@@ -4517,6 +4502,11 @@
         "year": 2025,
         "interest_to_banks_estimate_b": 139.5,
         "inflation_on_cash_b": 62.7
+      },
+      {
+        "year": 2026,
+        "interest_to_banks_estimate_b": 102.5,
+        "inflation_on_cash_b": null
       }
     ],
     "published": {
@@ -4545,12 +4535,9 @@
       }
     },
     "rule_costs": {
-      "ai_per_run_usd": 0.0004,
-      "ai_per_month_usd": 0.01,
-      "ai_tokens_last_run": {
-        "input": 1798,
-        "output": 343
-      },
+      "ai_per_run_usd": null,
+      "ai_per_month_usd": null,
+      "ai_tokens_last_run": null,
       "compute": "GitHub Actions runs public projects free.",
       "not_estimated": "Running a full money authority (payments, custody, audits, staff) has not been estimated. The book lists those costs in Chapter 9: interest on Stabilization Bills when the brake is on, custody fees, the cost of the switch, possibly dearer credit, and any losses on emergency loans."
     }

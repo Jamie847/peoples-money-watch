@@ -1,7 +1,7 @@
 {
-  "ran_at": "2026-12-03T14:27:38.577Z",
+  "ran_at": "2026-12-04T14:21:47.964Z",
   "isolated": true,
-  "context_sha256": "7bb8536368686264219f3204012de35aef93fce16c94f11331d2e68e2e7a9a96",
+  "context_sha256": "ecfb852187fddaed8d20555c037bd3fe5aa3a638ab4a355e54c984cd11f6b40a",
   "agents": [
     {
       "id": "purchasing-power-clock",
@@ -10,7 +10,7 @@
       "role": "analyst",
       "description": "Shows what a dollar saved at past dates buys today, from the published CPI-U. Facts only, no forecasts. A template for contributors.",
       "homepage": null,
-      "duration_ms": 51,
+      "duration_ms": 40,
       "isolated": true,
       "report": {
         "status": "info",
