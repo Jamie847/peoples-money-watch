@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-07T14:21:58.923Z",
+  "ran_at": "2026-12-08T14:20:54.104Z",
   "all_caught": true,
   "attacks": [
     {
@@ -24,7 +24,7 @@
       "id": "rewrite-entire-ledger",
       "description": "Rewrite history and re-seal EVERY entry so the chain looks perfect",
       "caught": true,
-      "detail": "chain re-sealed perfectly, but 58 witnessed checkpoint(s) expose it"
+      "detail": "chain re-sealed perfectly, but 59 witnessed checkpoint(s) expose it"
     },
     {
       "id": "edit-frozen-reading",
