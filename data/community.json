@@ -1,7 +1,7 @@
 {
-  "ran_at": "2026-12-09T14:24:56.670Z",
+  "ran_at": "2026-12-10T14:25:36.988Z",
   "isolated": true,
-  "context_sha256": "13837e4dc6e3f2121866c6eca0083c1aad7a4cf07f25298b1e65a0c6b8580794",
+  "context_sha256": "3e7357b51dab03f1c030c9652ae6dc1ffc4b59533aab19d648852d10c0956ae4",
   "agents": [
     {
       "id": "purchasing-power-clock",
@@ -10,31 +10,31 @@
       "role": "analyst",
       "description": "Shows what a dollar saved at past dates buys today, from the published CPI-U. Facts only, no forecasts. A template for contributors.",
       "homepage": null,
-      "duration_ms": 46,
+      "duration_ms": 51,
       "isolated": true,
       "report": {
         "status": "info",
-        "headline": "A dollar saved in January 2000 now buys about 50¢ (CPI-U, 2026-10)",
+        "headline": "A dollar saved in January 2000 now buys about 50¢ (CPI-U, 2026-11)",
         "recompute": null,
         "findings": [
           {
             "label": "A dollar saved in January 2000",
             "value": "buys 50¢ of goods today",
-            "note": "CPI-U 169.300 then vs 337.476 in 2026-10"
+            "note": "CPI-U 169.300 then vs 337.196 in 2026-11"
           },
           {
             "label": "A dollar saved in January 2020",
             "value": "buys 77¢ of goods today",
-            "note": "CPI-U 259.127 then vs 337.476 in 2026-10"
+            "note": "CPI-U 259.127 then vs 337.196 in 2026-11"
           },
           {
             "label": "A dollar saved at the shadow-run start (April 2026)",
-            "value": "buys 98¢ of goods today",
-            "note": "CPI-U 332.407 then vs 337.476 in 2026-10"
+            "value": "buys 99¢ of goods today",
+            "note": "CPI-U 332.407 then vs 337.196 in 2026-11"
           }
         ]
       },
-      "output_sha256": "9e9547a3e3d77ce8c620942d759a123c664ee088e92695ae124213bd73b0d609"
+      "output_sha256": "75255648cfe4a21111db0da6badba51f3274977be8877ff60d355df408cdcb3a"
     }
   ]
 }
