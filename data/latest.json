@@ -3,12 +3,12 @@
   "title": "The People's Watch — shadow run of The People's Money rule",
   "disclaimer": "Unofficial shadow run of a candidate design described in The People's Money (Jamie Murray, 2026). It is not the design's formal 18-month rehearsal, executes nothing, and publishes no national issuance figure. Each live reading after the starting quarter uses the rule's inputs exactly as published on its computation date (the starting quarter's prices were read at launch; see interpretation 8); all data are fetched through the St. Louis Fed's FRED/ALFRED; the replay and the sentinels use current (revised) data. Whether the rule would keep prices stable has not been tested. Not financial advice.",
   "run": {
-    "date": "2026-12-12",
-    "started_at": "2026-12-12T14:25:35.856Z",
-    "finished_at": "2026-12-12T14:30:01.735Z",
+    "date": "2026-12-13",
+    "started_at": "2026-12-13T14:25:53.714Z",
+    "finished_at": "2026-12-13T14:30:20.090Z",
     "mode": "live",
-    "ledger_seq": 67,
-    "ledger_hash": "192c177569bf5c22df213692bbc55c04f797ac4f0ce952e1add1b49967d1bd19"
+    "ledger_seq": 68,
+    "ledger_hash": "53a81774acb57eca04711fcd1d2c9e11f3c996515b5ebf66da5f8c941e20e997"
   },
   "fred_api": {
     "key_present": true,
@@ -18,15 +18,10 @@
     "via_api": 0,
     "via_csv": 27,
     "parity_identical": 1,
-    "parity_equivalent": 25,
+    "parity_equivalent": 26,
     "parity_different": [],
     "csv_check_errors": [],
-    "api_errors": [
-      {
-        "id": "CURRENCY",
-        "error": "download failed after 1 attempts: timeout after 5000ms"
-      }
-    ],
+    "api_errors": [],
     "cutover_blocked": [
       {
         "id": "CPI",
@@ -144,11 +139,11 @@
         "method": "decimal-values-v1",
         "series": "CPIAUCSL",
         "start": "1998-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 346,
         "api_sha256": "b04686407e697e2c10bdbf350feeb6e7eca02282c31bedba87397de4022ffaea",
         "csv_sha256": "1a1ab4e94a37350c89d7eb0e15cef250c15d01e463565b5b9902677e9072857a",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "PCE": {
         "schema": 2,
@@ -156,11 +151,11 @@
         "method": "decimal-values-v1",
         "series": "PCEPI",
         "start": "1998-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 346,
         "api_sha256": "d74be46642cc0fc6040bee188560d82a9f39919b8de104f90048a6051e0e3ac1",
         "csv_sha256": "c4689896467fbd5810ea1bebb34117dd2114a7b19480f168a081d878fd2e5812",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "GDP": {
         "schema": 2,
@@ -168,11 +163,11 @@
         "method": "decimal-values-v1",
         "series": "GDPCA",
         "start": "1980-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 46,
         "api_sha256": "22097abffbe7848e0d8c5794bee67322ad551435594edadc26b389f04c6926e2",
         "csv_sha256": "eb9a798ecd2da13423fd195cb6e247b101126cfa030a763331a8c0b8f50f5244",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "SWAPS": {
         "schema": 2,
@@ -180,11 +175,11 @@
         "method": "decimal-values-v1",
         "series": "SWPT",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1041,
         "api_sha256": "73d297f7285b9c7bc0022ff1a652572bf8c119080e463aeaaa8d3204e7ff0c5c",
         "csv_sha256": "6a4681ef262a6127469aa7a3b39dd09c4e922900db4cec6d44ef1e19237cd8e8",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "FIMA_REPO": {
         "schema": 2,
@@ -192,11 +187,11 @@
         "method": "decimal-values-v1",
         "series": "H41RESPPALGTRFNWW",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1041,
         "api_sha256": "38dbff7decc3f4d9fec5f8cff287f21596f2907c47f455fd078a6ee6a84326fb",
         "csv_sha256": "a697d3a15b896b1493accc1f579d3488de1b4748b95fd23ed5c127f72b96c8f6",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "FOREIGN_CUSTODY": {
         "schema": 2,
@@ -204,11 +199,11 @@
         "method": "decimal-values-v1",
         "series": "WMTSECL1",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1041,
         "api_sha256": "ac9ee045a5708d968a017f2a12914500a56f9a3acc0e42862ae7291523f31a44",
         "csv_sha256": "d4b829c824d3f222b3380fdbfe4569067da22c72dc68946fd35c3296c2ec4daa",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "DOLLAR_INDEX": {
         "schema": 2,
@@ -216,11 +211,11 @@
         "method": "decimal-values-v1",
         "series": "DTWEXBGS",
         "start": "2006-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 5245,
         "api_sha256": "885baba0e096cbe29a9b6886bec1cdfb5351f482ee0b1f924c5b8db6708f2e1f",
         "csv_sha256": "3dbb6af5ae3800784ff4909935db1c6488305fc108d86f0c9cb49f1a87077943",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "TEN_YEAR": {
         "schema": 2,
@@ -228,11 +223,11 @@
         "method": "decimal-values-v1",
         "series": "DGS10",
         "start": "2019-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1986,
         "api_sha256": "391c38eea600e143174493475b65bfa4640ca827a04a4e58cc604edf3c024ac4",
         "csv_sha256": "8d4b854e0b32a4331fa9fcceafbb3ac2250233510ea908c6b7011004dba157c2",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "STRESS_STL": {
         "schema": 2,
@@ -240,11 +235,11 @@
         "method": "decimal-values-v1",
         "series": "STLFSI4",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1040,
         "api_sha256": "8e8b87415b95d8118077b9b10981c4d0b634de36c18802ef1cac6f93d64e8d7a",
         "csv_sha256": "43b1c33b0cb39a6d531191c722f63366e3c14952aac566b79366df5e604ec1d9",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "STRESS_CHI": {
         "schema": 2,
@@ -252,11 +247,11 @@
         "method": "decimal-values-v1",
         "series": "NFCI",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1040,
         "api_sha256": "add7f334eeafeedf80f6df3a20bb682d1154a2ef3320d74dc077e84a6f89baff",
         "csv_sha256": "2630e540210206c667558e6f61160bd58f0e31eb05d31f2f699351ececbb59c9",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "BANK_CREDIT": {
         "schema": 2,
@@ -264,11 +259,11 @@
         "method": "decimal-values-v1",
         "series": "TOTLL",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1040,
         "api_sha256": "4d7dfda4f7cc3adce86e8ac012aa92f0b3e6cd21afb96e52e57ff8a9dfb2892e",
         "csv_sha256": "53f35cc91937f32e0ba505c9f360d0895bc668798d85758dc62c82e886f02531",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "SOFR": {
         "schema": 2,
@@ -276,11 +271,11 @@
         "method": "decimal-values-v1",
         "series": "SOFR",
         "start": "2021-07-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1358,
         "api_sha256": "c002ac469b5974821bccb8d141a88e1d5ca3941034f3bba6e8d78a215d229d26",
         "csv_sha256": "56c8df0de5bc80108ad370db43416e8d6ff95b5445e71c89f19778d7be438969",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "IORB": {
         "schema": 2,
@@ -288,11 +283,11 @@
         "method": "decimal-values-v1",
         "series": "IORB",
         "start": "2021-07-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1965,
         "api_sha256": "da6e0fd5d1d6e85af70d7269cf383f14e34571c72eadeae8421f6c99819127c9",
         "csv_sha256": "80f3d8073a6113ebb256c90cbd9b6761e058c10150c4ddc986c7d22827fd63b5",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "RESERVES": {
         "schema": 2,
@@ -300,11 +295,11 @@
         "method": "decimal-values-v1",
         "series": "WRESBAL",
         "start": "2002-12-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1252,
         "api_sha256": "0bcad45d3fc45dd237738983ecb2edf7e2db0f03f58fc01e1a0f4463e1fbc1a6",
         "csv_sha256": "28ae6a33001a17f7280d5a1d07837fddfde40c219ab02cf1ff9c2ddf063b80eb",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "TGA": {
         "schema": 2,
@@ -312,11 +307,11 @@
         "method": "decimal-values-v1",
         "series": "WTREGEN",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1041,
         "api_sha256": "89e13dfe2a8e249cfb4a3a881f6836dc1663f0002d9e8971b1c0917c59852875",
         "csv_sha256": "09af0ffbf8af3cd7f96aa5a2217094823b57372e7fb3307f8f897759126d8533",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "ON_RRP": {
         "schema": 2,
@@ -324,11 +319,11 @@
         "method": "decimal-values-v1",
         "series": "RRPONTSYD",
         "start": "2019-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1983,
         "api_sha256": "94f43191a167b3fe5600c144d35511c03f8e2bce16a7fefab01596893d0e04a3",
         "csv_sha256": "135e000fce3296bbf002674c09f1656be717603aa0bccb0bddc16a4819c4212f",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "EXPECT_5Y5Y": {
         "schema": 2,
@@ -336,11 +331,11 @@
         "method": "decimal-values-v1",
         "series": "T5YIFR",
         "start": "2003-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 5990,
         "api_sha256": "e6aa61eaf17787527e8d65841b706b754ccc700dede6dbb47135fa60247ed816",
         "csv_sha256": "de6c8082726b252e8bb5a6fa19205a537a1ee1298a29d6779be54ab5984836ab",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "EXPECT_MICH": {
         "schema": 2,
@@ -348,11 +343,11 @@
         "method": "decimal-values-v1",
         "series": "MICH",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 238,
         "api_sha256": "3bef23c67a50f15286cbd1f8b31e3e3c8e0476f0e924bcb47b634c820db73bf6",
         "csv_sha256": "cde358870d6942d9d0662600ac96f7c1c18c556246b684cddb0197126ceb1a9a",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "MEDIAN_CPI": {
         "schema": 2,
@@ -360,11 +355,11 @@
         "method": "decimal-values-v1",
         "series": "MEDCPIM158SFRBCLE",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 239,
         "api_sha256": "fa78a87b02d97e9b5d4d61ccbcd9919f82331535ca858d58963253c2fcd7c327",
         "csv_sha256": "5912e867ed68bb8a310d710fa4a9b543456945ba717e723a65603e73d445d0d4",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "UNEMPLOYMENT": {
         "schema": 2,
@@ -372,21 +367,32 @@
         "method": "decimal-values-v1",
         "series": "UNRATE",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 238,
         "api_sha256": "c6d60554e26365ea6198235176e4cab6650694dbebcc9d94f8e33d1eefb46335",
         "csv_sha256": "c8929f63dea783db8e9aa88e8e591b2e1bc5e3926c34aa2b8ccaf4558f8936a6",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "BASE": {
         "schema": 1,
         "status": "identical",
         "series": "BOGMBASE",
         "start": "1999-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "api_sha256": "1b984bc5aac29993e8a3e044a584cb324d3c0a39ac8e68e4fe0f6701dac150f3",
         "csv_sha256": "1b984bc5aac29993e8a3e044a584cb324d3c0a39ac8e68e4fe0f6701dac150f3",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
+      },
+      "CURRENCY": {
+        "schema": 2,
+        "status": "equivalent",
+        "method": "decimal-values-v1",
+        "series": "WCURCIR",
+        "start": "2003-01-01",
+        "checked_on": "2026-12-13",
+        "observations": 1250,
+        "api_sha256": "0202695e31685a52ed7a8d613f15ba3f9264c8d5fab3f6146c72118a55ffb2ee",
+        "csv_sha256": "0bca1fd661699870fa3a432500c8716f8a7160bfb97b2f7497e41b90180fb501"
       },
       "NGDP": {
         "schema": 2,
@@ -394,11 +400,11 @@
         "method": "decimal-values-v1",
         "series": "GDP",
         "start": "1999-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 111,
         "api_sha256": "7d1c227ccf5be45991648134b160c2ea0def0155bc3494d216d783975b9393d0",
         "csv_sha256": "9663e6bab2a494ab55299bfb53a523e811acb76a8abe2d1024771ae7c94cc233",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "POPULATION": {
         "schema": 2,
@@ -406,11 +412,11 @@
         "method": "decimal-values-v1",
         "series": "POPTHM",
         "start": "1999-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 334,
         "api_sha256": "7619f62bf8f210a9cde0841671c78f60ed36e716042a8b7263dab057838869c0",
         "csv_sha256": "ebe84dbefd6042e53031cde1a9825ca97367851a6053e29c68a3f73a6c47e257",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "PRODUCTIVITY": {
         "schema": 2,
@@ -418,11 +424,11 @@
         "method": "decimal-values-v1",
         "series": "OPHNFB",
         "start": "1999-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 111,
         "api_sha256": "e92523117fe09968a29c26eef845c143c4c3ad5f9c28eb17682a8e8aba8f3503",
         "csv_sha256": "dce6bdc4c55ef6df94abfafa76c05031484488a8083f4020c7e43461565e5c71",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "IOER": {
         "schema": 2,
@@ -430,11 +436,11 @@
         "method": "decimal-values-v1",
         "series": "IOER",
         "start": "2008-10-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 4676,
         "api_sha256": "7a5e53b3698038c81ca6cc48cacdd982ade5c36f62a886aa4689bbc33351d541",
         "csv_sha256": "7e00dee924a8e5cc956302ca5aaf802a40341251a248a95d4860960df22e3292",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       },
       "FED_REMIT": {
         "schema": 2,
@@ -442,11 +448,11 @@
         "method": "decimal-values-v1",
         "series": "RESPPLLOPNWW",
         "start": "2007-01-01",
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "observations": 1041,
         "api_sha256": "ffc45bef9f970f76377a9a0fbcd0ffcd2c05b5689d93039b3abc654940ae81eb",
         "csv_sha256": "5850984aca80e34d7e5a21fb2a224f80430d843e21f6cedbbaa6c9a1715d80ff",
-        "prior_checked_on": "2026-12-11"
+        "prior_checked_on": "2026-12-12"
       }
     }
   },
@@ -3061,9 +3067,9 @@
     }
   },
   "community": {
-    "ran_at": "2026-12-12T14:25:35.543Z",
+    "ran_at": "2026-12-13T14:25:53.402Z",
     "isolated": true,
-    "context_sha256": "0fd45379960ebe7468527baf9f8ce3ddf7cf4557f9b991549798f1c26a631bf2",
+    "context_sha256": "96b02dde6548f48c0d7804d07dd0501b7eb8187c54d3d2d723e7fa457145d862",
     "agents": [
       {
         "id": "purchasing-power-clock",
@@ -3072,7 +3078,7 @@
         "role": "analyst",
         "description": "Shows what a dollar saved at past dates buys today, from the published CPI-U. Facts only, no forecasts. A template for contributors.",
         "homepage": null,
-        "duration_ms": 64,
+        "duration_ms": 55,
         "isolated": true,
         "report": {
           "status": "info",
@@ -3102,7 +3108,7 @@
   },
   "recomputes": [],
   "redteam": {
-    "ran_at": "2026-12-12T14:25:35.800Z",
+    "ran_at": "2026-12-13T14:25:53.659Z",
     "all_caught": true,
     "attacks": [
       {
@@ -3127,7 +3133,7 @@
         "id": "rewrite-entire-ledger",
         "description": "Rewrite history and re-seal EVERY entry so the chain looks perfect",
         "caught": true,
-        "detail": "chain re-sealed perfectly, but 63 witnessed checkpoint(s) expose it"
+        "detail": "chain re-sealed perfectly, but 64 witnessed checkpoint(s) expose it"
       },
       {
         "id": "edit-frozen-reading",
@@ -3270,7 +3276,7 @@
       {
         "name": "ledger-chain",
         "status": "ok",
-        "detail": "68 entries; head 192c177569bf5c22…"
+        "detail": "69 entries; head 53a81774acb57eca…"
       },
       {
         "name": "input-fingerprints",
@@ -3937,7 +3943,7 @@
   ],
   "report": {
     "source": "template",
-    "reason": "Reporter error: Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChwzU5Ks3TFqnytbdsrSx\"}",
+    "reason": "Reporter error: Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChytJLzig3EfFj72oZXAv\"}",
     "model": "claude-haiku-5-5",
     "headline": "Rule allows 2.23% path growth for 2026-Q3; brake off",
     "paragraphs": [
