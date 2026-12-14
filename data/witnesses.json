@@ -1533,9 +1533,10 @@
       "ledger_entry_hash": "53a81774acb57eca04711fcd1d2c9e11f3c996515b5ebf66da5f8c941e20e997",
       "run_date": "2026-12-13",
       "bitcoin": {
-        "status": "pending",
+        "status": "confirmed",
+        "block_height": 980011,
         "ots_file": "data/checkpoints/000068-2026-12-13.json.ots",
-        "submitted": "2026-12-13T14:30:28.085Z"
+        "explorer": "https://mempool.space/block/980011"
       },
       "sigstore": {
         "attestation_url": "https://github.com/Jamie847/peoples-money-watch/attestations/80579512",
@@ -1549,6 +1550,24 @@
         "lookup": "https://web.archive.org/web/*/https://raw.githubusercontent.com/Jamie847/peoples-money-watch/c00aed3fea929deb99692918093390755b594a02/data/checkpoints/000068-2026-12-13.json",
         "status": "saved"
       }
+    },
+    {
+      "file": "data/checkpoints/000069-2026-12-14.json",
+      "ledger_seq": 69,
+      "ledger_entry_hash": "2d2d2fd65f5dd243ad7751a783f3312027d1f2839c197e2e872c2af745afbf83",
+      "run_date": "2026-12-14",
+      "bitcoin": {
+        "status": "pending",
+        "ots_file": "data/checkpoints/000069-2026-12-14.json.ots",
+        "submitted": "2026-12-14T14:34:43.866Z"
+      },
+      "sigstore": {
+        "attestation_url": "https://github.com/Jamie847/peoples-money-watch/attestations/81039541",
+        "rekor_log_index": 4400119052,
+        "rekor_search": "https://search.sigstore.dev/?logIndex=4400119052",
+        "verify": "gh attestation verify data/checkpoints/000069-2026-12-14.json --repo Jamie847/peoples-money-watch"
+      },
+      "wayback": null
     }
   ]
 }
