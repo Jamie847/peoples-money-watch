@@ -3,12 +3,12 @@
   "title": "The People's Watch — shadow run of The People's Money rule",
   "disclaimer": "Unofficial shadow run of a candidate design described in The People's Money (Jamie Murray, 2026). It is not the design's formal 18-month rehearsal, executes nothing, and publishes no national issuance figure. Each live reading after the starting quarter uses the rule's inputs exactly as published on its computation date (the starting quarter's prices were read at launch; see interpretation 8); all data are fetched through the St. Louis Fed's FRED/ALFRED; the replay and the sentinels use current (revised) data. Whether the rule would keep prices stable has not been tested. Not financial advice.",
   "run": {
-    "date": "2026-12-18",
-    "started_at": "2026-12-18T14:23:59.730Z",
-    "finished_at": "2026-12-18T14:28:18.910Z",
+    "date": "2026-12-19",
+    "started_at": "2026-12-19T14:29:57.937Z",
+    "finished_at": "2026-12-19T14:37:05.412Z",
     "mode": "live",
-    "ledger_seq": 73,
-    "ledger_hash": "9e294c3392e6718e12bd5a75ea36415cabcc4243839c7ea99281ca497497ce2e"
+    "ledger_seq": 74,
+    "ledger_hash": "4370f15bdf880c9093ff8d1e00bb216009bb82f6e6eb44dcf04cc937805261f0"
   },
   "fred_api": {
     "key_present": true,
@@ -16,9 +16,9 @@
     "use_from": "2099-12-31",
     "not_before": "2026-11-16",
     "via_api": 0,
-    "via_csv": 27,
+    "via_csv": 22,
     "parity_identical": 1,
-    "parity_equivalent": 26,
+    "parity_equivalent": 21,
     "parity_different": [],
     "csv_check_errors": [],
     "api_errors": [],
@@ -133,41 +133,17 @@
       }
     ],
     "parity_evidence": {
-      "CPI": {
-        "schema": 2,
-        "status": "equivalent",
-        "method": "decimal-values-v1",
-        "series": "CPIAUCSL",
-        "start": "1998-01-01",
-        "checked_on": "2026-12-18",
-        "observations": 346,
-        "api_sha256": "b04686407e697e2c10bdbf350feeb6e7eca02282c31bedba87397de4022ffaea",
-        "csv_sha256": "1a1ab4e94a37350c89d7eb0e15cef250c15d01e463565b5b9902677e9072857a",
-        "prior_checked_on": "2026-12-17"
-      },
       "PCE": {
         "schema": 2,
         "status": "equivalent",
         "method": "decimal-values-v1",
         "series": "PCEPI",
         "start": "1998-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 346,
         "api_sha256": "d74be46642cc0fc6040bee188560d82a9f39919b8de104f90048a6051e0e3ac1",
         "csv_sha256": "c4689896467fbd5810ea1bebb34117dd2114a7b19480f168a081d878fd2e5812",
-        "prior_checked_on": "2026-12-17"
-      },
-      "GDP": {
-        "schema": 2,
-        "status": "equivalent",
-        "method": "decimal-values-v1",
-        "series": "GDPCA",
-        "start": "1980-01-01",
-        "checked_on": "2026-12-18",
-        "observations": 46,
-        "api_sha256": "22097abffbe7848e0d8c5794bee67322ad551435594edadc26b389f04c6926e2",
-        "csv_sha256": "eb9a798ecd2da13423fd195cb6e247b101126cfa030a763331a8c0b8f50f5244",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "SWAPS": {
         "schema": 2,
@@ -175,11 +151,11 @@
         "method": "decimal-values-v1",
         "series": "SWPT",
         "start": "2007-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 1042,
         "api_sha256": "85bb45ae44df1a12afd8b39c06d6d52f5d0fab13683a4f7a5a3e8f3a10ccb32b",
         "csv_sha256": "b0c7c64de3ecf5e9da8ce37c363d9ccf231cf78d635c1ce742372f40f6f74273",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "FIMA_REPO": {
         "schema": 2,
@@ -187,11 +163,11 @@
         "method": "decimal-values-v1",
         "series": "H41RESPPALGTRFNWW",
         "start": "2007-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 1042,
         "api_sha256": "4e43e5a139240ef61d5964c3fbb28ea6eb6c735094528eb9e05da196ce7b07fa",
         "csv_sha256": "afcc934ebd06df3214eb66aad9c24cafab8f9f6834de7d3ebbce6be95a187936",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "FOREIGN_CUSTODY": {
         "schema": 2,
@@ -199,11 +175,11 @@
         "method": "decimal-values-v1",
         "series": "WMTSECL1",
         "start": "2007-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 1042,
         "api_sha256": "3d03cf4448c54610c037590e8e9e15e62acdaab0299c0372ed74858d6efa5346",
         "csv_sha256": "eff924f2b61ec58eb96c900bc9ab8b6e4b58f108e012b9e8cd08a3df8fec108b",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "DOLLAR_INDEX": {
         "schema": 2,
@@ -211,11 +187,11 @@
         "method": "decimal-values-v1",
         "series": "DTWEXBGS",
         "start": "2006-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 5250,
         "api_sha256": "5ee08bcb797f26ec437ee0e70bc05fbb19cf930e41955cbaa113650b899d9a0a",
         "csv_sha256": "9ca6334a7cbf15b56898a6c38b162229a50a3ba07052a701b8d75c885dac2dda",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "TEN_YEAR": {
         "schema": 2,
@@ -223,11 +199,11 @@
         "method": "decimal-values-v1",
         "series": "DGS10",
         "start": "2019-01-01",
-        "checked_on": "2026-12-18",
-        "observations": 1990,
-        "api_sha256": "eed08e53d182e03521f7f1a580c895822981bff070232e54ea5e8b395effb9e5",
-        "csv_sha256": "d1b0de8d823e21bffbf025ab4ff740dbce21f9ea404e89928c338155eb54fb7d",
-        "prior_checked_on": "2026-12-17"
+        "checked_on": "2026-12-19",
+        "observations": 1991,
+        "api_sha256": "efa202b6b89b00379a27e9046570e93b76d9cbde19ea5def2b87901ab39dc959",
+        "csv_sha256": "595437911c6075a9e91141fb7b4f948264eb8618c0901a2b48fd21b4b1d66c75",
+        "prior_checked_on": "2026-12-18"
       },
       "STRESS_STL": {
         "schema": 2,
@@ -235,23 +211,11 @@
         "method": "decimal-values-v1",
         "series": "STLFSI4",
         "start": "2007-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 1041,
         "api_sha256": "dd59ab050b1e8e369d89fcbd4842c79d7955739b5d9d28ed7c0ac4b778bf4bfa",
         "csv_sha256": "7fd1cca653997d377f656036d46bb636c51ff90ef0f34a72325ce66b810d1576",
-        "prior_checked_on": "2026-12-17"
-      },
-      "STRESS_CHI": {
-        "schema": 2,
-        "status": "equivalent",
-        "method": "decimal-values-v1",
-        "series": "NFCI",
-        "start": "2007-01-01",
-        "checked_on": "2026-12-18",
-        "observations": 1041,
-        "api_sha256": "be59d2d77524893a4e8e4f1683bf19f61dc2e7d6561a7f86454b2c725d8fc0be",
-        "csv_sha256": "89dec17f4838db6c7f7dbff3b0891cf0fb8e1a66e4ffd7068f74cd0addc7d0ca",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "BANK_CREDIT": {
         "schema": 2,
@@ -259,11 +223,11 @@
         "method": "decimal-values-v1",
         "series": "TOTLL",
         "start": "2007-01-01",
-        "checked_on": "2026-12-18",
-        "observations": 1040,
-        "api_sha256": "4d7dfda4f7cc3adce86e8ac012aa92f0b3e6cd21afb96e52e57ff8a9dfb2892e",
-        "csv_sha256": "53f35cc91937f32e0ba505c9f360d0895bc668798d85758dc62c82e886f02531",
-        "prior_checked_on": "2026-12-17"
+        "checked_on": "2026-12-19",
+        "observations": 1041,
+        "api_sha256": "d19ac11988fa2964e3a5542324eb5bbff4e5baa42755c14a13849e4a784b3954",
+        "csv_sha256": "ab04e154dbba94d5349c98999d39053ac6f1df240407ed1afda30d4b70361e2b",
+        "prior_checked_on": "2026-12-18"
       },
       "SOFR": {
         "schema": 2,
@@ -271,11 +235,11 @@
         "method": "decimal-values-v1",
         "series": "SOFR",
         "start": "2021-07-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 1363,
         "api_sha256": "f79e49bdd6cfefefa6bba0f3e5f9feb07549497876682835715dad23684bd603",
         "csv_sha256": "4612093e5d67bae8062761cfcd21a07676afe238b50e9095ff43b2602b1f9699",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "IORB": {
         "schema": 2,
@@ -283,23 +247,11 @@
         "method": "decimal-values-v1",
         "series": "IORB",
         "start": "2021-07-01",
-        "checked_on": "2026-12-18",
-        "observations": 1969,
-        "api_sha256": "0fc87a2e8f7257ce98a2ef31e50beb72ca95914741eef016df217c2e72174336",
-        "csv_sha256": "4956d3e45f31def1f46feea5275ea9869694700347b8daedd2432ccb20d1fe07",
-        "prior_checked_on": "2026-12-17"
-      },
-      "RESERVES": {
-        "schema": 2,
-        "status": "equivalent",
-        "method": "decimal-values-v1",
-        "series": "WRESBAL",
-        "start": "2002-12-01",
-        "checked_on": "2026-12-18",
-        "observations": 1253,
-        "api_sha256": "df4a3169e99a04c07ee53d74515102ac6c432c5d93ab50573e217d0f0ff68e5a",
-        "csv_sha256": "efef6c8f86509734ab36726f60fbfe7f23722eb0d8b959dd4c7952f1bee53f3f",
-        "prior_checked_on": "2026-12-17"
+        "checked_on": "2026-12-19",
+        "observations": 1972,
+        "api_sha256": "ac57bc34304d8a3d39a0786b1a9cca355c6fc875597b01054c3ea9559a834a9d",
+        "csv_sha256": "f93dd8170abf733c0d02b530408ee80112441f77ba52c499bb9410c18cfc5c1a",
+        "prior_checked_on": "2026-12-18"
       },
       "TGA": {
         "schema": 2,
@@ -307,11 +259,11 @@
         "method": "decimal-values-v1",
         "series": "WTREGEN",
         "start": "2007-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 1042,
         "api_sha256": "aaf8711e2e8af63aaa3a389e97501e90e3094a4113564373ddb9bb7ba4a3da64",
         "csv_sha256": "4904c77944b2fe7ca0fbf9215a1595bb51567669d8bc54ca39c03abb130123dd",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "ON_RRP": {
         "schema": 2,
@@ -319,11 +271,11 @@
         "method": "decimal-values-v1",
         "series": "RRPONTSYD",
         "start": "2019-01-01",
-        "checked_on": "2026-12-18",
-        "observations": 1987,
-        "api_sha256": "ea7b4c484550831474465d15d88159c4b3637c9fc091ec7f23cb940df962d8b5",
-        "csv_sha256": "c9d2029f85d04adef95cabf62972bf6bed60f6585c25a296b0f6b43e3e610005",
-        "prior_checked_on": "2026-12-17"
+        "checked_on": "2026-12-19",
+        "observations": 1988,
+        "api_sha256": "2b37587f9b95908c8ad4971d45b6c7a26acdbef11069469dec235661b0f66a7c",
+        "csv_sha256": "3c118eb5c79d4695b974acec3d64be587f90eaf77b8db9b7cd16d4945154c5b4",
+        "prior_checked_on": "2026-12-18"
       },
       "EXPECT_5Y5Y": {
         "schema": 2,
@@ -331,11 +283,11 @@
         "method": "decimal-values-v1",
         "series": "T5YIFR",
         "start": "2003-01-01",
-        "checked_on": "2026-12-18",
-        "observations": 5994,
-        "api_sha256": "0cfd4e3bc730ebaa773f6f43b06119b0e4484359bef23a8a74afab528e5de398",
-        "csv_sha256": "95e579852f0c616bc2837ac4ba7f7f7e02c51f25d166683b113cca68b0d9c858",
-        "prior_checked_on": "2026-12-17"
+        "checked_on": "2026-12-19",
+        "observations": 5995,
+        "api_sha256": "ffbb8ef76e87ebc807c991dace65e6f5917112418a69dd2b46af5ac45be687a7",
+        "csv_sha256": "4f89e4f0c9e5e02a987835eb527cdb72b2dd9fe7d35923a3f6572f7f2da6eb85",
+        "prior_checked_on": "2026-12-18"
       },
       "EXPECT_MICH": {
         "schema": 2,
@@ -343,11 +295,11 @@
         "method": "decimal-values-v1",
         "series": "MICH",
         "start": "2007-01-01",
-        "checked_on": "2026-12-18",
-        "observations": 238,
-        "api_sha256": "3bef23c67a50f15286cbd1f8b31e3e3c8e0476f0e924bcb47b634c820db73bf6",
-        "csv_sha256": "cde358870d6942d9d0662600ac96f7c1c18c556246b684cddb0197126ceb1a9a",
-        "prior_checked_on": "2026-12-17"
+        "checked_on": "2026-12-19",
+        "observations": 239,
+        "api_sha256": "661aca353825bcfbb3637f19729f4d8c6cfe0a2cb8cb3c2662bb51412c7746e1",
+        "csv_sha256": "66c164d9c85625808c164133c0eeb91012f9f8c1b8792f90ebd78588f42eb8a6",
+        "prior_checked_on": "2026-12-18"
       },
       "MEDIAN_CPI": {
         "schema": 2,
@@ -355,11 +307,11 @@
         "method": "decimal-values-v1",
         "series": "MEDCPIM158SFRBCLE",
         "start": "2007-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 239,
         "api_sha256": "fa78a87b02d97e9b5d4d61ccbcd9919f82331535ca858d58963253c2fcd7c327",
         "csv_sha256": "5912e867ed68bb8a310d710fa4a9b543456945ba717e723a65603e73d445d0d4",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "UNEMPLOYMENT": {
         "schema": 2,
@@ -367,33 +319,21 @@
         "method": "decimal-values-v1",
         "series": "UNRATE",
         "start": "2007-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 238,
         "api_sha256": "c6d60554e26365ea6198235176e4cab6650694dbebcc9d94f8e33d1eefb46335",
         "csv_sha256": "c8929f63dea783db8e9aa88e8e591b2e1bc5e3926c34aa2b8ccaf4558f8936a6",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "BASE": {
         "schema": 1,
         "status": "identical",
         "series": "BOGMBASE",
         "start": "1999-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "api_sha256": "1b984bc5aac29993e8a3e044a584cb324d3c0a39ac8e68e4fe0f6701dac150f3",
         "csv_sha256": "1b984bc5aac29993e8a3e044a584cb324d3c0a39ac8e68e4fe0f6701dac150f3",
-        "prior_checked_on": "2026-12-17"
-      },
-      "CURRENCY": {
-        "schema": 2,
-        "status": "equivalent",
-        "method": "decimal-values-v1",
-        "series": "WCURCIR",
-        "start": "2003-01-01",
-        "checked_on": "2026-12-18",
-        "observations": 1251,
-        "api_sha256": "787563d86eef0bf2b0b9140d4ef020d23674d4f03edf605b03566af3bf1f1e09",
-        "csv_sha256": "53445cee7ff52e10e2114c673a840de27ac6447d539c2b67828ba0db096a1768",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "NGDP": {
         "schema": 2,
@@ -401,11 +341,11 @@
         "method": "decimal-values-v1",
         "series": "GDP",
         "start": "1999-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 111,
         "api_sha256": "7d1c227ccf5be45991648134b160c2ea0def0155bc3494d216d783975b9393d0",
         "csv_sha256": "9663e6bab2a494ab55299bfb53a523e811acb76a8abe2d1024771ae7c94cc233",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "POPULATION": {
         "schema": 2,
@@ -413,11 +353,11 @@
         "method": "decimal-values-v1",
         "series": "POPTHM",
         "start": "1999-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 334,
         "api_sha256": "7619f62bf8f210a9cde0841671c78f60ed36e716042a8b7263dab057838869c0",
         "csv_sha256": "ebe84dbefd6042e53031cde1a9825ca97367851a6053e29c68a3f73a6c47e257",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "PRODUCTIVITY": {
         "schema": 2,
@@ -425,11 +365,11 @@
         "method": "decimal-values-v1",
         "series": "OPHNFB",
         "start": "1999-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 111,
         "api_sha256": "e92523117fe09968a29c26eef845c143c4c3ad5f9c28eb17682a8e8aba8f3503",
         "csv_sha256": "dce6bdc4c55ef6df94abfafa76c05031484488a8083f4020c7e43461565e5c71",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "IOER": {
         "schema": 2,
@@ -437,11 +377,11 @@
         "method": "decimal-values-v1",
         "series": "IOER",
         "start": "2008-10-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 4676,
         "api_sha256": "7a5e53b3698038c81ca6cc48cacdd982ade5c36f62a886aa4689bbc33351d541",
         "csv_sha256": "7e00dee924a8e5cc956302ca5aaf802a40341251a248a95d4860960df22e3292",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       },
       "FED_REMIT": {
         "schema": 2,
@@ -449,11 +389,11 @@
         "method": "decimal-values-v1",
         "series": "RESPPLLOPNWW",
         "start": "2007-01-01",
-        "checked_on": "2026-12-18",
+        "checked_on": "2026-12-19",
         "observations": 1042,
         "api_sha256": "520b0ecf100bcf792487043cd34dc3856ad72724d8b0a98e6c524835034760ce",
         "csv_sha256": "56a801331da40173b34a50af2d1a3935386f22dc6017b7f10d728d1925d81d50",
-        "prior_checked_on": "2026-12-17"
+        "prior_checked_on": "2026-12-18"
       }
     }
   },
@@ -484,2039 +424,24 @@
   },
   "live": {
     "epoch": "2026-Q2",
-    "latest": {
-      "quarter": "2026-Q3",
-      "epoch": "2026-Q2",
-      "computation_date": "2026-11-15",
-      "computed_at": "2026-11-15",
-      "launch_backfill": false,
-      "complete": true,
-      "missing": [],
-      "gdp_note": null,
-      "input_sha256": {
-        "CPI": "6d3bfd3a9c8db29389679f36b1104d83b38cf8c93fa918a313e16745742bf23f",
-        "PCE": "a0ecdc8beb5ae21496d38b9a37015016aae800e8cc6c794ae31304c5eea2e478",
-        "GDP": "d286a338ec90b9a03eb34d7edc2c5b2e8a66268e6e2d67cd0b2bdbcc2be5c64e"
-      },
-      "data_vintage": {
-        "as_published_on": "2026-11-15",
-        "dir": "data/inputs/vintages/2026-11-15"
-      },
-      "base_source": "frozen starting quarter",
-      "inputs": {
-        "base_months": [
-          "2026-04-01",
-          "2026-05-01",
-          "2026-06-01"
-        ],
-        "current_months": [
-          "2026-07-01",
-          "2026-08-01",
-          "2026-09-01"
-        ],
-        "base": {
-          "cpi": [
-            332.407,
-            333.979,
-            332.568
-          ],
-          "pce": [
-            130.672,
-            131.241,
-            131.106
-          ]
-        },
-        "cur": {
-          "cpi": [
-            332.813,
-            334.131,
-            336.298
-          ],
-          "pce": [
-            131.187,
-            131.611,
-            132.257
-          ]
-        },
-        "gdp_years": [
-          2015,
-          2016,
-          2017,
-          2018,
-          2019,
-          2020,
-          2021,
-          2022,
-          2023,
-          2024,
-          2025
-        ],
-        "gdp_levels": [
-          18799.622,
-          19141.672,
-          19612.102,
-          20193.896,
-          20715.671,
-          20284.5,
-          21556.002,
-          22079.726,
-          22724.135,
-          23394.892,
-          23943.305
-        ]
-      },
-      "calculators": {
-        "A": {
-          "trend_growth_pct": 2.465841868740683,
-          "gap_cpi_lp": 0.42833034886508214,
-          "gap_pce_lp": 0.5167038957783457,
-          "gap_lp": 0.47251712232171394,
-          "allowance_raw_pct": 2.2295833075798264,
-          "allowance_pct": 2.2295833075798264,
-          "quarterly_step_pct": 0.5527951735381675
-        },
-        "B": {
-          "trend_growth_pct": 2.46584186874068,
-          "gap_cpi_lp": 0.42833034886511356,
-          "gap_pce_lp": 0.5167038957783809,
-          "gap_lp": 0.47251712232174725,
-          "allowance_raw_pct": 2.2295833075798064,
-          "allowance_pct": 2.2295833075798064,
-          "quarterly_step_pct": 0.5527951735381521
-        },
-        "C": {
-          "trend_growth_pct": 2.4658418687406796,
-          "gap_cpi_lp": 0.42833034886509125,
-          "gap_pce_lp": 0.5167038957783467,
-          "gap_lp": 0.47251712232171905,
-          "allowance_raw_pct": 2.22958330757982,
-          "allowance_pct": 2.22958330757982,
-          "quarterly_step_pct": 0.5527951735381555
-        }
-      },
-      "consensus": {
-        "agreed": true,
-        "calculators_agreeing": [
-          "A",
-          "B",
-          "C"
-        ],
-        "calculators_unavailable": [],
-        "full_quorum": true,
-        "disagreements": [],
-        "tolerance": 1e-9
-      },
-      "available": true,
-      "outputs": {
-        "trend_growth_pct": 2.465841868740683,
-        "gap_cpi_lp": 0.42833034886508214,
-        "gap_pce_lp": 0.5167038957783457,
-        "gap_lp": 0.47251712232171394,
-        "allowance_raw_pct": 2.2295833075798264,
-        "allowance_pct": 2.2295833075798264,
-        "quarterly_step_pct": 0.5527951735381675
-      },
-      "frozen_sha256": "a3b522eeb96269ebdbe607bd0dcc116b9f204305d86284c7721e93a9f8b1b70d"
-    },
-    "readings": [
-      {
-        "quarter": "2026-Q2",
-        "computation_date": "2026-08-15",
-        "available": true,
-        "launch_backfill": true,
-        "gap_lp": 0,
-        "allowance_pct": 2.466,
-        "trend_growth_pct": 2.466
-      },
-      {
-        "quarter": "2026-Q3",
-        "computation_date": "2026-11-15",
-        "available": true,
-        "launch_backfill": false,
-        "gap_lp": 0.473,
-        "allowance_pct": 2.23,
-        "trend_growth_pct": 2.466
-      }
-    ],
-    "path_index": [
-      {
-        "quarter": "2026-Q2",
-        "path_index": 100.6108
-      },
-      {
-        "quarter": "2026-Q3",
-        "path_index": 101.167
-      }
-    ],
+    "latest": null,
+    "readings": [],
+    "path_index": [],
     "brake": {
-      "quarter": "2026-Q3",
-      "gap_lp": 0.47251712232171394,
       "phase": "off",
-      "consecutive_above": 0,
-      "note": "Brake not needed."
+      "note": "No live readings."
     },
-    "brake_history": [
-      {
-        "quarter": "2026-Q2",
-        "gap_lp": 0,
-        "phase": "off",
-        "consecutive_above": 0,
-        "note": "Brake not needed."
-      },
-      {
-        "quarter": "2026-Q3",
-        "gap_lp": 0.47251712232171394,
-        "phase": "off",
-        "consecutive_above": 0,
-        "note": "Brake not needed."
-      }
-    ],
-    "next": {
-      "quarter": "2026-Q4",
-      "computation_date": "2027-02-15",
-      "months_needed": [
-        "2026-10-01",
-        "2026-11-01",
-        "2026-12-01"
-      ],
-      "months_published": {
-        "CPI": [
-          "2026-10-01",
-          "2026-11-01"
-        ],
-        "PCE": [
-          "2026-10-01"
-        ]
-      }
-    }
+    "brake_history": [],
+    "next": null
   },
-  "replays": [
-    {
-      "epoch": "2000-Q1",
-      "label": "Signal replay from 2000-Q1",
-      "caveat": "Uses today's revised data and actual prices. The rule did not run, so prices were not affected by it. This shows what the rule would have signaled, not what would have happened.",
-      "calculators_A_B_max_difference": 4.263256414560601e-14,
-      "rows": [
-        {
-          "quarter": "2000-Q1",
-          "trend_growth_pct": 3.226,
-          "gap_lp": 0,
-          "allowance_pct": 3.226,
-          "allowance_raw_pct": 3.226,
-          "path_index": 100.797,
-          "brake": "off"
-        },
-        {
-          "quarter": "2000-Q2",
-          "trend_growth_pct": 3.226,
-          "gap_lp": 0.628,
-          "allowance_pct": 2.912,
-          "allowance_raw_pct": 2.912,
-          "path_index": 101.523,
-          "brake": "off"
-        },
-        {
-          "quarter": "2000-Q3",
-          "trend_growth_pct": 3.226,
-          "gap_lp": 1.404,
-          "allowance_pct": 2.524,
-          "allowance_raw_pct": 2.524,
-          "path_index": 102.157,
-          "brake": "off"
-        },
-        {
-          "quarter": "2000-Q4",
-          "trend_growth_pct": 3.226,
-          "gap_lp": 2.041,
-          "allowance_pct": 2.205,
-          "allowance_raw_pct": 2.205,
-          "path_index": 102.716,
-          "brake": "off"
-        },
-        {
-          "quarter": "2001-Q1",
-          "trend_growth_pct": 3.445,
-          "gap_lp": 2.886,
-          "allowance_pct": 2.002,
-          "allowance_raw_pct": 2.002,
-          "path_index": 103.226,
-          "brake": "off"
-        },
-        {
-          "quarter": "2001-Q2",
-          "trend_growth_pct": 3.445,
-          "gap_lp": 3.469,
-          "allowance_pct": 1.71,
-          "allowance_raw_pct": 1.71,
-          "path_index": 103.665,
-          "brake": "armed"
-        },
-        {
-          "quarter": "2001-Q3",
-          "trend_growth_pct": 3.445,
-          "gap_lp": 3.635,
-          "allowance_pct": 1.627,
-          "allowance_raw_pct": 1.627,
-          "path_index": 104.084,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2001-Q4",
-          "trend_growth_pct": 3.445,
-          "gap_lp": 3.618,
-          "allowance_pct": 1.636,
-          "allowance_raw_pct": 1.636,
-          "path_index": 104.507,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2002-Q1",
-          "trend_growth_pct": 3.551,
-          "gap_lp": 3.878,
-          "allowance_pct": 1.612,
-          "allowance_raw_pct": 1.612,
-          "path_index": 104.926,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2002-Q2",
-          "trend_growth_pct": 3.551,
-          "gap_lp": 4.639,
-          "allowance_pct": 1.232,
-          "allowance_raw_pct": 1.232,
-          "path_index": 105.247,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2002-Q3",
-          "trend_growth_pct": 3.551,
-          "gap_lp": 5.166,
-          "allowance_pct": 0.968,
-          "allowance_raw_pct": 0.968,
-          "path_index": 105.501,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2002-Q4",
-          "trend_growth_pct": 3.551,
-          "gap_lp": 5.694,
-          "allowance_pct": 0.704,
-          "allowance_raw_pct": 0.704,
-          "path_index": 105.686,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2003-Q1",
-          "trend_growth_pct": 3.369,
-          "gap_lp": 6.586,
-          "allowance_pct": 0.076,
-          "allowance_raw_pct": 0.076,
-          "path_index": 105.706,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2003-Q2",
-          "trend_growth_pct": 3.369,
-          "gap_lp": 6.554,
-          "allowance_pct": 0.092,
-          "allowance_raw_pct": 0.092,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2003-Q3",
-          "trend_growth_pct": 3.369,
-          "gap_lp": 7.254,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -0.258,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2003-Q4",
-          "trend_growth_pct": 3.369,
-          "gap_lp": 7.689,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -0.476,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2004-Q1",
-          "trend_growth_pct": 3.373,
-          "gap_lp": 8.494,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -0.874,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2004-Q2",
-          "trend_growth_pct": 3.373,
-          "gap_lp": 9.221,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -1.237,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2004-Q3",
-          "trend_growth_pct": 3.373,
-          "gap_lp": 9.784,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -1.519,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2004-Q4",
-          "trend_growth_pct": 3.373,
-          "gap_lp": 10.744,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -1.999,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2005-Q1",
-          "trend_growth_pct": 3.355,
-          "gap_lp": 11.286,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -2.288,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2005-Q2",
-          "trend_growth_pct": 3.355,
-          "gap_lp": 11.937,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -2.613,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2005-Q3",
-          "trend_growth_pct": 3.355,
-          "gap_lp": 13.226,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.258,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2005-Q4",
-          "trend_growth_pct": 3.355,
-          "gap_lp": 14.086,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.688,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2006-Q1",
-          "trend_growth_pct": 3.435,
-          "gap_lp": 14.605,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.867,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2006-Q2",
-          "trend_growth_pct": 3.435,
-          "gap_lp": 15.491,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -4.31,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2006-Q3",
-          "trend_growth_pct": 3.435,
-          "gap_lp": 16.319,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -4.724,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2006-Q4",
-          "trend_growth_pct": 3.435,
-          "gap_lp": 16.031,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -4.58,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2007-Q1",
-          "trend_growth_pct": 3.336,
-          "gap_lp": 16.974,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -5.151,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2007-Q2",
-          "trend_growth_pct": 3.336,
-          "gap_lp": 17.96,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -5.644,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2007-Q3",
-          "trend_growth_pct": 3.336,
-          "gap_lp": 18.557,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -5.942,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2007-Q4",
-          "trend_growth_pct": 3.336,
-          "gap_lp": 19.673,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.5,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2008-Q1",
-          "trend_growth_pct": 3.092,
-          "gap_lp": 20.616,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -7.216,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2008-Q2",
-          "trend_growth_pct": 3.092,
-          "gap_lp": 21.747,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -7.782,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2008-Q3",
-          "trend_growth_pct": 3.092,
-          "gap_lp": 23.043,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -8.429,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2008-Q4",
-          "trend_growth_pct": 3.092,
-          "gap_lp": 21.08,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -7.448,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2009-Q1",
-          "trend_growth_pct": 2.655,
-          "gap_lp": 20.396,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -7.543,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2009-Q2",
-          "trend_growth_pct": 2.655,
-          "gap_lp": 20.859,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -7.775,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2009-Q3",
-          "trend_growth_pct": 2.655,
-          "gap_lp": 21.631,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -8.161,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2009-Q4",
-          "trend_growth_pct": 2.655,
-          "gap_lp": 22.405,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -8.548,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2010-Q1",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 22.678,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -9.42,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2010-Q2",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 22.737,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -9.45,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2010-Q3",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 22.98,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -9.571,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2010-Q4",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 23.702,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -9.933,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2011-Q1",
-          "trend_growth_pct": 1.78,
-          "gap_lp": 24.651,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -10.545,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2011-Q2",
-          "trend_growth_pct": 1.78,
-          "gap_lp": 25.706,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -11.073,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2011-Q3",
-          "trend_growth_pct": 1.78,
-          "gap_lp": 26.261,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -11.35,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2011-Q4",
-          "trend_growth_pct": 1.78,
-          "gap_lp": 26.65,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -11.545,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2012-Q1",
-          "trend_growth_pct": 1.841,
-          "gap_lp": 27.261,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -11.789,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2012-Q2",
-          "trend_growth_pct": 1.841,
-          "gap_lp": 27.487,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -11.902,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2012-Q3",
-          "trend_growth_pct": 1.841,
-          "gap_lp": 27.858,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -12.088,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2012-Q4",
-          "trend_growth_pct": 1.841,
-          "gap_lp": 28.469,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -12.393,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2013-Q1",
-          "trend_growth_pct": 1.9,
-          "gap_lp": 28.844,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -12.522,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2013-Q2",
-          "trend_growth_pct": 1.9,
-          "gap_lp": 28.815,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -12.507,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2013-Q3",
-          "trend_growth_pct": 1.9,
-          "gap_lp": 29.29,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -12.745,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2013-Q4",
-          "trend_growth_pct": 1.9,
-          "gap_lp": 29.658,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -12.929,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2014-Q1",
-          "trend_growth_pct": 1.832,
-          "gap_lp": 30.198,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.267,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2014-Q2",
-          "trend_growth_pct": 1.832,
-          "gap_lp": 30.686,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.511,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2014-Q3",
-          "trend_growth_pct": 1.832,
-          "gap_lp": 30.95,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.643,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2014-Q4",
-          "trend_growth_pct": 1.832,
-          "gap_lp": 30.759,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.547,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2015-Q1",
-          "trend_growth_pct": 1.7,
-          "gap_lp": 30.21,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.405,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2015-Q2",
-          "trend_growth_pct": 1.7,
-          "gap_lp": 30.799,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.699,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2015-Q3",
-          "trend_growth_pct": 1.7,
-          "gap_lp": 31.117,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.858,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2015-Q4",
-          "trend_growth_pct": 1.7,
-          "gap_lp": 31.075,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.837,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2016-Q1",
-          "trend_growth_pct": 1.646,
-          "gap_lp": 31.068,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.888,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2016-Q2",
-          "trend_growth_pct": 1.646,
-          "gap_lp": 31.783,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -14.245,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2016-Q3",
-          "trend_growth_pct": 1.646,
-          "gap_lp": 32.167,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -14.437,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2016-Q4",
-          "trend_growth_pct": 1.646,
-          "gap_lp": 32.712,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -14.71,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2017-Q1",
-          "trend_growth_pct": 1.55,
-          "gap_lp": 33.353,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -15.127,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2017-Q2",
-          "trend_growth_pct": 1.55,
-          "gap_lp": 33.511,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -15.206,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2017-Q3",
-          "trend_growth_pct": 1.55,
-          "gap_lp": 33.926,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -15.413,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2017-Q4",
-          "trend_growth_pct": 1.55,
-          "gap_lp": 34.621,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -15.761,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2018-Q1",
-          "trend_growth_pct": 1.595,
-          "gap_lp": 35.389,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.099,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2018-Q2",
-          "trend_growth_pct": 1.595,
-          "gap_lp": 35.922,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.366,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2018-Q3",
-          "trend_growth_pct": 1.595,
-          "gap_lp": 36.29,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.55,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2018-Q4",
-          "trend_growth_pct": 1.595,
-          "gap_lp": 36.683,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.746,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2019-Q1",
-          "trend_growth_pct": 1.88,
-          "gap_lp": 36.918,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.579,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2019-Q2",
-          "trend_growth_pct": 1.88,
-          "gap_lp": 37.563,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.901,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2019-Q3",
-          "trend_growth_pct": 1.88,
-          "gap_lp": 37.847,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -17.043,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2019-Q4",
-          "trend_growth_pct": 1.88,
-          "gap_lp": 38.393,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -17.316,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2020-Q1",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 38.747,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.977,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2020-Q2",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 38.051,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.629,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2020-Q3",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 39.011,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -17.109,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2020-Q4",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 39.625,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -17.416,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2021-Q1",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 40.668,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -18.415,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2021-Q2",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 42.311,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -19.237,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2021-Q3",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 43.778,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -19.97,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2021-Q4",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 45.687,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -20.925,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q1",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 47.702,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -21.462,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q2",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 49.756,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -22.489,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q3",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 51.025,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -23.124,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q4",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 52.058,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -23.64,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q1",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 52.965,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -24.079,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q2",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 53.694,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -24.444,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q3",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 54.464,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -24.829,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q4",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 55.102,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -25.148,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q1",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 55.96,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -25.497,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q2",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 56.597,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -25.816,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q3",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 56.976,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -26.005,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q4",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 57.688,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -26.361,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2025-Q1",
-          "trend_growth_pct": 2.526,
-          "gap_lp": 58.532,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -26.74,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2025-Q2",
-          "trend_growth_pct": 2.526,
-          "gap_lp": 59.032,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -26.99,
-          "path_index": 105.731,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2025-Q3",
-          "trend_growth_pct": 2.526,
-          "gap_lp": 59.733,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -27.34,
-          "path_index": 105.731,
-          "brake": "engaged"
-        }
-      ],
-      "summary": {
-        "quarters": 103,
-        "max_gap_lp": 59.733,
-        "first_brake_engaged": "2001-Q3",
-        "quarters_brake_engaged": 97,
-        "quarters_at_floor": 89
-      }
-    },
-    {
-      "epoch": "2008-Q1",
-      "label": "Signal replay from 2008-Q1",
-      "caveat": "Uses today's revised data and actual prices. The rule did not run, so prices were not affected by it. This shows what the rule would have signaled, not what would have happened.",
-      "calculators_A_B_max_difference": 5.1514348342607263e-14,
-      "rows": [
-        {
-          "quarter": "2008-Q1",
-          "trend_growth_pct": 3.092,
-          "gap_lp": 0,
-          "allowance_pct": 3.092,
-          "allowance_raw_pct": 3.092,
-          "path_index": 100.764,
-          "brake": "off"
-        },
-        {
-          "quarter": "2008-Q2",
-          "trend_growth_pct": 3.092,
-          "gap_lp": 1.131,
-          "allowance_pct": 2.527,
-          "allowance_raw_pct": 2.527,
-          "path_index": 101.395,
-          "brake": "off"
-        },
-        {
-          "quarter": "2008-Q3",
-          "trend_growth_pct": 3.092,
-          "gap_lp": 2.427,
-          "allowance_pct": 1.879,
-          "allowance_raw_pct": 1.879,
-          "path_index": 101.868,
-          "brake": "off"
-        },
-        {
-          "quarter": "2008-Q4",
-          "trend_growth_pct": 3.092,
-          "gap_lp": 0.463,
-          "allowance_pct": 2.86,
-          "allowance_raw_pct": 2.86,
-          "path_index": 102.588,
-          "brake": "off"
-        },
-        {
-          "quarter": "2009-Q1",
-          "trend_growth_pct": 2.655,
-          "gap_lp": -0.221,
-          "allowance_pct": 2.765,
-          "allowance_raw_pct": 2.765,
-          "path_index": 103.29,
-          "brake": "off"
-        },
-        {
-          "quarter": "2009-Q2",
-          "trend_growth_pct": 2.655,
-          "gap_lp": 0.243,
-          "allowance_pct": 2.534,
-          "allowance_raw_pct": 2.534,
-          "path_index": 103.939,
-          "brake": "off"
-        },
-        {
-          "quarter": "2009-Q3",
-          "trend_growth_pct": 2.655,
-          "gap_lp": 1.015,
-          "allowance_pct": 2.148,
-          "allowance_raw_pct": 2.148,
-          "path_index": 104.492,
-          "brake": "off"
-        },
-        {
-          "quarter": "2009-Q4",
-          "trend_growth_pct": 2.655,
-          "gap_lp": 1.789,
-          "allowance_pct": 1.761,
-          "allowance_raw_pct": 1.761,
-          "path_index": 104.949,
-          "brake": "off"
-        },
-        {
-          "quarter": "2010-Q1",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 2.061,
-          "allowance_pct": 0.888,
-          "allowance_raw_pct": 0.888,
-          "path_index": 105.181,
-          "brake": "off"
-        },
-        {
-          "quarter": "2010-Q2",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 2.121,
-          "allowance_pct": 0.858,
-          "allowance_raw_pct": 0.858,
-          "path_index": 105.406,
-          "brake": "off"
-        },
-        {
-          "quarter": "2010-Q3",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 2.364,
-          "allowance_pct": 0.737,
-          "allowance_raw_pct": 0.737,
-          "path_index": 105.6,
-          "brake": "off"
-        },
-        {
-          "quarter": "2010-Q4",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 3.086,
-          "allowance_pct": 0.376,
-          "allowance_raw_pct": 0.376,
-          "path_index": 105.699,
-          "brake": "armed"
-        },
-        {
-          "quarter": "2011-Q1",
-          "trend_growth_pct": 1.78,
-          "gap_lp": 4.035,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -0.237,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2011-Q2",
-          "trend_growth_pct": 1.78,
-          "gap_lp": 5.089,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -0.764,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2011-Q3",
-          "trend_growth_pct": 1.78,
-          "gap_lp": 5.645,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -1.042,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2011-Q4",
-          "trend_growth_pct": 1.78,
-          "gap_lp": 6.034,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -1.237,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2012-Q1",
-          "trend_growth_pct": 1.841,
-          "gap_lp": 6.645,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -1.481,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2012-Q2",
-          "trend_growth_pct": 1.841,
-          "gap_lp": 6.871,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -1.594,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2012-Q3",
-          "trend_growth_pct": 1.841,
-          "gap_lp": 7.241,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -1.779,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2012-Q4",
-          "trend_growth_pct": 1.841,
-          "gap_lp": 7.852,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -2.085,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2013-Q1",
-          "trend_growth_pct": 1.9,
-          "gap_lp": 8.228,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -2.214,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2013-Q2",
-          "trend_growth_pct": 1.9,
-          "gap_lp": 8.199,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -2.199,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2013-Q3",
-          "trend_growth_pct": 1.9,
-          "gap_lp": 8.673,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -2.437,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2013-Q4",
-          "trend_growth_pct": 1.9,
-          "gap_lp": 9.042,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -2.621,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2014-Q1",
-          "trend_growth_pct": 1.832,
-          "gap_lp": 9.582,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -2.958,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2014-Q2",
-          "trend_growth_pct": 1.832,
-          "gap_lp": 10.07,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.202,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2014-Q3",
-          "trend_growth_pct": 1.832,
-          "gap_lp": 10.334,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.335,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2014-Q4",
-          "trend_growth_pct": 1.832,
-          "gap_lp": 10.143,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.239,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2015-Q1",
-          "trend_growth_pct": 1.7,
-          "gap_lp": 9.594,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.097,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2015-Q2",
-          "trend_growth_pct": 1.7,
-          "gap_lp": 10.182,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.391,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2015-Q3",
-          "trend_growth_pct": 1.7,
-          "gap_lp": 10.5,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.55,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2015-Q4",
-          "trend_growth_pct": 1.7,
-          "gap_lp": 10.458,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.529,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2016-Q1",
-          "trend_growth_pct": 1.646,
-          "gap_lp": 10.452,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.58,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2016-Q2",
-          "trend_growth_pct": 1.646,
-          "gap_lp": 11.166,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.937,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2016-Q3",
-          "trend_growth_pct": 1.646,
-          "gap_lp": 11.55,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -4.129,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2016-Q4",
-          "trend_growth_pct": 1.646,
-          "gap_lp": 12.095,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -4.402,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2017-Q1",
-          "trend_growth_pct": 1.55,
-          "gap_lp": 12.737,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -4.819,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2017-Q2",
-          "trend_growth_pct": 1.55,
-          "gap_lp": 12.895,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -4.898,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2017-Q3",
-          "trend_growth_pct": 1.55,
-          "gap_lp": 13.31,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -5.105,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2017-Q4",
-          "trend_growth_pct": 1.55,
-          "gap_lp": 14.004,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -5.453,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2018-Q1",
-          "trend_growth_pct": 1.595,
-          "gap_lp": 14.772,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -5.791,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2018-Q2",
-          "trend_growth_pct": 1.595,
-          "gap_lp": 15.306,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.058,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2018-Q3",
-          "trend_growth_pct": 1.595,
-          "gap_lp": 15.674,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.242,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2018-Q4",
-          "trend_growth_pct": 1.595,
-          "gap_lp": 16.066,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.438,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2019-Q1",
-          "trend_growth_pct": 1.88,
-          "gap_lp": 16.301,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.27,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2019-Q2",
-          "trend_growth_pct": 1.88,
-          "gap_lp": 16.946,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.593,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2019-Q3",
-          "trend_growth_pct": 1.88,
-          "gap_lp": 17.231,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.735,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2019-Q4",
-          "trend_growth_pct": 1.88,
-          "gap_lp": 17.777,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -7.008,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2020-Q1",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 18.131,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.669,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2020-Q2",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 17.435,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.321,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2020-Q3",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 18.395,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.801,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2020-Q4",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 19.009,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -7.108,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2021-Q1",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 20.051,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -8.107,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2021-Q2",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 21.695,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -8.929,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2021-Q3",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 23.162,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -9.662,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2021-Q4",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 25.071,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -10.617,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q1",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 27.086,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -11.154,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q2",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 29.14,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -12.181,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q3",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 30.409,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -12.815,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q4",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 31.441,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.331,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q1",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 32.349,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -13.771,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q2",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 33.077,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -14.136,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q3",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 33.847,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -14.521,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q4",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 34.486,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -14.84,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q1",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 35.343,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -15.188,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q2",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 35.981,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -15.507,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q3",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 36.359,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -15.696,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q4",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 37.071,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.053,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2025-Q1",
-          "trend_growth_pct": 2.526,
-          "gap_lp": 37.915,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.432,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2025-Q2",
-          "trend_growth_pct": 2.526,
-          "gap_lp": 38.416,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -16.682,
-          "path_index": 105.699,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2025-Q3",
-          "trend_growth_pct": 2.526,
-          "gap_lp": 39.116,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -17.032,
-          "path_index": 105.699,
-          "brake": "engaged"
-        }
-      ],
-      "summary": {
-        "quarters": 71,
-        "max_gap_lp": 39.116,
-        "first_brake_engaged": "2011-Q1",
-        "quarters_brake_engaged": 59,
-        "quarters_at_floor": 59
-      }
-    },
-    {
-      "epoch": "2020-Q1",
-      "label": "Signal replay from 2020-Q1",
-      "caveat": "Uses today's revised data and actual prices. The rule did not run, so prices were not affected by it. This shows what the rule would have signaled, not what would have happened.",
-      "calculators_A_B_max_difference": 3.907985046680551e-14,
-      "rows": [
-        {
-          "quarter": "2020-Q1",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 0,
-          "allowance_pct": 2.396,
-          "allowance_raw_pct": 2.396,
-          "path_index": 100.594,
-          "brake": "off"
-        },
-        {
-          "quarter": "2020-Q2",
-          "trend_growth_pct": 2.396,
-          "gap_lp": -0.696,
-          "allowance_pct": 2.744,
-          "allowance_raw_pct": 2.744,
-          "path_index": 101.277,
-          "brake": "off"
-        },
-        {
-          "quarter": "2020-Q3",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 0.264,
-          "allowance_pct": 2.264,
-          "allowance_raw_pct": 2.264,
-          "path_index": 101.845,
-          "brake": "off"
-        },
-        {
-          "quarter": "2020-Q4",
-          "trend_growth_pct": 2.396,
-          "gap_lp": 0.878,
-          "allowance_pct": 1.957,
-          "allowance_raw_pct": 1.957,
-          "path_index": 102.34,
-          "brake": "off"
-        },
-        {
-          "quarter": "2021-Q1",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 1.921,
-          "allowance_pct": 0.958,
-          "allowance_raw_pct": 0.958,
-          "path_index": 102.584,
-          "brake": "off"
-        },
-        {
-          "quarter": "2021-Q2",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 3.564,
-          "allowance_pct": 0.137,
-          "allowance_raw_pct": 0.137,
-          "path_index": 102.619,
-          "brake": "armed"
-        },
-        {
-          "quarter": "2021-Q3",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 5.031,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -0.597,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2021-Q4",
-          "trend_growth_pct": 1.919,
-          "gap_lp": 6.94,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -1.551,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q1",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 8.955,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -2.088,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q2",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 11.009,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.115,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q3",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 12.278,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -3.75,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2022-Q4",
-          "trend_growth_pct": 2.389,
-          "gap_lp": 13.311,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -4.266,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q1",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 14.218,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -4.706,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q2",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 14.947,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -5.07,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q3",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 15.717,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -5.455,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2023-Q4",
-          "trend_growth_pct": 2.403,
-          "gap_lp": 16.355,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -5.775,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q1",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 17.213,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.123,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q2",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 17.85,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.442,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q3",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 18.229,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.631,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2024-Q4",
-          "trend_growth_pct": 2.483,
-          "gap_lp": 18.941,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -6.987,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2025-Q1",
-          "trend_growth_pct": 2.526,
-          "gap_lp": 19.785,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -7.366,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2025-Q2",
-          "trend_growth_pct": 2.526,
-          "gap_lp": 20.285,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -7.617,
-          "path_index": 102.619,
-          "brake": "engaged"
-        },
-        {
-          "quarter": "2025-Q3",
-          "trend_growth_pct": 2.526,
-          "gap_lp": 20.986,
-          "allowance_pct": 0,
-          "allowance_raw_pct": -7.967,
-          "path_index": 102.619,
-          "brake": "engaged"
-        }
-      ],
-      "summary": {
-        "quarters": 23,
-        "max_gap_lp": 20.986,
-        "first_brake_engaged": "2021-Q3",
-        "quarters_brake_engaged": 17,
-        "quarters_at_floor": 17
-      }
-    }
-  ],
+  "replays": [],
   "integrity": {
     "sources": [
       {
         "id": "CPI",
-        "check": "fresh",
-        "status": "ok",
-        "detail": "Latest 2026-11-01; 346 observations; sha256 1a1ab4e94a37…"
+        "check": "fetched",
+        "status": "fail",
+        "detail": "Could not read CPIAUCSL: download failed after 3 attempts: HTTP 403"
       },
       {
         "id": "PCE",
@@ -2526,9 +451,9 @@
       },
       {
         "id": "GDP",
-        "check": "fresh",
-        "status": "ok",
-        "detail": "Latest 2025-01-01; 46 observations; sha256 eb9a798ecd2d…"
+        "check": "fetched",
+        "status": "fail",
+        "detail": "Could not read GDPCA: download failed after 3 attempts: HTTP 403"
       },
       {
         "id": "SWAPS",
@@ -2564,7 +489,7 @@
         "id": "TEN_YEAR",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-12-16; 1990 observations; sha256 d1b0de8d823e…"
+        "detail": "Latest 2026-12-17; 1991 observations; sha256 595437911c60…"
       },
       {
         "id": "STRESS_STL",
@@ -2574,15 +499,15 @@
       },
       {
         "id": "STRESS_CHI",
-        "check": "fresh",
-        "status": "ok",
-        "detail": "Latest 2026-12-11; 1041 observations; sha256 89dec17f4838…"
+        "check": "fetched",
+        "status": "fail",
+        "detail": "Could not read NFCI: download failed after 3 attempts: HTTP 403"
       },
       {
         "id": "BANK_CREDIT",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-12-02; 1040 observations; sha256 53f35cc91937…"
+        "detail": "Latest 2026-12-09; 1041 observations; sha256 ab04e154dbba…"
       },
       {
         "id": "SOFR",
@@ -2594,13 +519,13 @@
         "id": "IORB",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-12-18; 1969 observations; sha256 4956d3e45f31…"
+        "detail": "Latest 2026-12-21; 1972 observations; sha256 f93dd8170abf…"
       },
       {
         "id": "RESERVES",
-        "check": "fresh",
-        "status": "ok",
-        "detail": "Latest 2026-12-16; 1253 observations; sha256 efef6c8f8650…"
+        "check": "fetched",
+        "status": "fail",
+        "detail": "Could not read WRESBAL: download failed after 3 attempts: HTTP 403"
       },
       {
         "id": "TGA",
@@ -2612,19 +537,19 @@
         "id": "ON_RRP",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-12-17; 1987 observations; sha256 c9d2029f85d0…"
+        "detail": "Latest 2026-12-18; 1988 observations; sha256 3c118eb5c79d…"
       },
       {
         "id": "EXPECT_5Y5Y",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-12-17; 5994 observations; sha256 95e579852f0c…"
+        "detail": "Latest 2026-12-18; 5995 observations; sha256 4f89e4f0c9e5…"
       },
       {
         "id": "EXPECT_MICH",
         "check": "fresh",
         "status": "ok",
-        "detail": "Latest 2026-10-01; 238 observations; sha256 cde358870d69…"
+        "detail": "Latest 2026-11-01; 239 observations; sha256 66c164d9c856…"
       },
       {
         "id": "MEDIAN_CPI",
@@ -2646,9 +571,9 @@
       },
       {
         "id": "CURRENCY",
-        "check": "fresh",
-        "status": "ok",
-        "detail": "Latest 2026-12-16; 1251 observations; sha256 53445cee7ff5…"
+        "check": "fetched",
+        "status": "fail",
+        "detail": "Could not read WCURCIR: download failed after 3 attempts: HTTP 403"
       },
       {
         "id": "NGDP",
@@ -2681,11 +606,7 @@
         "detail": "Latest 2026-12-16; 1042 observations; sha256 56a801331da4…"
       }
     ],
-    "index_agreement": {
-      "check": "index-agreement",
-      "status": "warn",
-      "detail": "Not enough history for a 12-month comparison"
-    }
+    "index_agreement": null
   },
   "sentinels": {
     "global_dollar": {
@@ -2851,40 +772,19 @@
         },
         {
           "id": "STRESS_CHI",
-          "title": "National Financial Conditions Index (0 = average; above 0 = tighter than average)",
-          "agency": "Federal Reserve Bank of Chicago",
-          "as_of": "2026-12-11",
-          "latest": -0.433,
-          "units": "index",
-          "metric": "level",
-          "metric_label": "latest level",
-          "value": -0.433,
-          "watch": 0.5,
-          "stress": 1,
-          "direction": "up",
-          "status": "calm",
-          "note": "Stand-in for the design's payment-stress index.",
-          "calibration": {
-            "since": "2007-01-05",
-            "readings": 1035,
-            "watch_rate_pct": 7.5,
-            "stress_rate_pct": 3.6,
-            "stress_periods": [
-              "2008",
-              "2009"
-            ]
-          }
+          "status": "unavailable",
+          "detail": "download failed after 3 attempts: HTTP 403"
         },
         {
           "id": "BANK_CREDIT",
           "title": "Loans and leases in bank credit, all commercial banks",
           "agency": "Federal Reserve Board (H.8)",
-          "as_of": "2026-12-02",
-          "latest": 14311.7429,
+          "as_of": "2026-12-09",
+          "latest": 14344.5328,
           "units": "billions of dollars",
           "metric": "pct_change_52w",
           "metric_label": "52-week change, %",
-          "value": 7.848,
+          "value": 7.852,
           "watch": null,
           "stress": null,
           "direction": "up",
@@ -2896,12 +796,12 @@
           "id": "TEN_YEAR",
           "title": "10-year Treasury constant-maturity yield",
           "agency": "Federal Reserve Board (H.15)",
-          "as_of": "2026-12-16",
-          "latest": 4.9,
+          "as_of": "2026-12-17",
+          "latest": 4.99,
           "units": "percent",
           "metric": "change_vs_epoch_pp",
           "metric_label": "change since shadow-run start, points",
-          "value": 0.478,
+          "value": 0.568,
           "watch": 1.5,
           "stress": 3,
           "direction": "up",
@@ -2941,20 +841,8 @@
         },
         {
           "id": "RESERVES",
-          "title": "Bank reserve balances at the Federal Reserve, week average",
-          "agency": "Federal Reserve Board (H.4.1)",
-          "as_of": "2026-12-16",
-          "latest": 2995713,
-          "units": "millions of dollars",
-          "metric": "level_billions",
-          "metric_label": "outstanding, $ billions",
-          "value": 2995.713,
-          "watch": null,
-          "stress": null,
-          "direction": "up",
-          "status": "context",
-          "note": "Context: the reserves that would become custody balances behind protected accounts at the switch (Ch. 8).",
-          "calibration": null
+          "status": "unavailable",
+          "detail": "download failed after 3 attempts: HTTP 403"
         },
         {
           "id": "TGA",
@@ -2977,12 +865,12 @@
           "id": "ON_RRP",
           "title": "Overnight reverse repo with the Fed (cash parked by money funds)",
           "agency": "Federal Reserve Bank of New York",
-          "as_of": "2026-12-17",
-          "latest": 19.502,
+          "as_of": "2026-12-18",
+          "latest": 0.468,
           "units": "billions of dollars",
           "metric": "level",
           "metric_label": "latest level",
-          "value": 19.502,
+          "value": 0.468,
           "watch": null,
           "stress": null,
           "direction": "up",
@@ -2994,7 +882,7 @@
           "id": "EXPECT_5Y5Y",
           "title": "Market inflation expectation for the five years starting five years from now",
           "agency": "Federal Reserve Bank of St. Louis (from Treasury yields)",
-          "as_of": "2026-12-17",
+          "as_of": "2026-12-18",
           "latest": 2.15,
           "units": "percent a year",
           "metric": "level",
@@ -3017,12 +905,12 @@
           "id": "EXPECT_MICH",
           "title": "Households' expected inflation over the next year",
           "agency": "University of Michigan Surveys of Consumers",
-          "as_of": "2026-10-01",
-          "latest": 4.7,
+          "as_of": "2026-11-01",
+          "latest": 3.7,
           "units": "percent",
           "metric": "level",
           "metric_label": "latest level",
-          "value": 4.7,
+          "value": 3.7,
           "watch": null,
           "stress": null,
           "direction": "up",
@@ -3068,9 +956,9 @@
     }
   },
   "community": {
-    "ran_at": "2026-12-18T14:23:58.889Z",
+    "ran_at": "2026-12-19T14:29:57.602Z",
     "isolated": true,
-    "context_sha256": "11a99ddfa732e593571fdd5b60f33e75938402015b06d89c1d119cb48f1c9121",
+    "context_sha256": "43f97c11e73e0d81b74e5b84add76e5aeb7ce02289a289917d17a7633b4fc8c9",
     "agents": [
       {
         "id": "purchasing-power-clock",
@@ -3079,7 +967,7 @@
         "role": "analyst",
         "description": "Shows what a dollar saved at past dates buys today, from the published CPI-U. Facts only, no forecasts. A template for contributors.",
         "homepage": null,
-        "duration_ms": 54,
+        "duration_ms": 53,
         "isolated": true,
         "report": {
           "status": "info",
@@ -3109,7 +997,7 @@
   },
   "recomputes": [],
   "redteam": {
-    "ran_at": "2026-12-18T14:23:59.674Z",
+    "ran_at": "2026-12-19T14:29:57.878Z",
     "all_caught": true,
     "attacks": [
       {
@@ -3134,7 +1022,7 @@
         "id": "rewrite-entire-ledger",
         "description": "Rewrite history and re-seal EVERY entry so the chain looks perfect",
         "caught": true,
-        "detail": "chain re-sealed perfectly, but 69 witnessed checkpoint(s) expose it"
+        "detail": "chain re-sealed perfectly, but 70 witnessed checkpoint(s) expose it"
       },
       {
         "id": "edit-frozen-reading",
@@ -3210,26 +1098,87 @@
     }
   },
   "instruction": {
-    "authorized": true,
-    "quarter": "2026-Q3",
-    "instruction": "Raise the target path for public money by 0.553% this quarter (an annual rate of 2.23%). Issue only enough to close any shortfall below the path, in three monthly installments; if the stock is at or above the path, issue nothing. Brake OFF: no Stabilization Bill offer.",
-    "reasons": [],
-    "executed": false,
-    "note": "Shadow run: nothing is executed. No national dollar issuance figure is published until a reconciled model release supports one (Ch. 10)."
+    "authorized": false,
+    "instruction": "NO ACTION. The executor refuses to act without a verified target.",
+    "reasons": [
+      "No completed live quarter yet."
+    ],
+    "executed": false
   },
   "packets": [
     {
-      "id": "INDEX_DISAGREEMENT-fb7aae51ed",
-      "type": "INDEX_DISAGREEMENT",
-      "severity": "review",
-      "title": "Price indexes disagree by undefined percentage points (undefined)",
-      "what_happened": "Not enough history for a 12-month comparison",
-      "what_the_rule_says": "The average still governs, the gap is published, and an inspector general reviews both series (Ch. 7).",
-      "who_decides": "Inspector general",
+      "id": "DATA_PROBLEM-ad4a611df3",
+      "type": "DATA_PROBLEM",
+      "severity": "urgent",
+      "title": "Data problem: CPI",
+      "what_happened": "Could not read CPIAUCSL: download failed after 3 attempts: HTTP 403",
+      "what_the_rule_says": "Stale inputs are disclosed; monthly payments of an allowance already fixed continue; no first issuance occurs without a verified target (Ch. 7).",
+      "who_decides": "Inspector general (inputs); money authority (disclosure)",
       "evidence": {
-        "check": "index-agreement",
-        "status": "warn",
-        "detail": "Not enough history for a 12-month comparison"
+        "id": "CPI",
+        "check": "fetched",
+        "status": "fail",
+        "detail": "Could not read CPIAUCSL: download failed after 3 attempts: HTTP 403"
+      }
+    },
+    {
+      "id": "DATA_PROBLEM-8d65131d1a",
+      "type": "DATA_PROBLEM",
+      "severity": "urgent",
+      "title": "Data problem: GDP",
+      "what_happened": "Could not read GDPCA: download failed after 3 attempts: HTTP 403",
+      "what_the_rule_says": "Stale inputs are disclosed; monthly payments of an allowance already fixed continue; no first issuance occurs without a verified target (Ch. 7).",
+      "who_decides": "Inspector general (inputs); money authority (disclosure)",
+      "evidence": {
+        "id": "GDP",
+        "check": "fetched",
+        "status": "fail",
+        "detail": "Could not read GDPCA: download failed after 3 attempts: HTTP 403"
+      }
+    },
+    {
+      "id": "DATA_PROBLEM-949ebd7284",
+      "type": "DATA_PROBLEM",
+      "severity": "urgent",
+      "title": "Data problem: STRESS_CHI",
+      "what_happened": "Could not read NFCI: download failed after 3 attempts: HTTP 403",
+      "what_the_rule_says": "Stale inputs are disclosed; monthly payments of an allowance already fixed continue; no first issuance occurs without a verified target (Ch. 7).",
+      "who_decides": "Inspector general (inputs); money authority (disclosure)",
+      "evidence": {
+        "id": "STRESS_CHI",
+        "check": "fetched",
+        "status": "fail",
+        "detail": "Could not read NFCI: download failed after 3 attempts: HTTP 403"
+      }
+    },
+    {
+      "id": "DATA_PROBLEM-8624aabf42",
+      "type": "DATA_PROBLEM",
+      "severity": "urgent",
+      "title": "Data problem: RESERVES",
+      "what_happened": "Could not read WRESBAL: download failed after 3 attempts: HTTP 403",
+      "what_the_rule_says": "Stale inputs are disclosed; monthly payments of an allowance already fixed continue; no first issuance occurs without a verified target (Ch. 7).",
+      "who_decides": "Inspector general (inputs); money authority (disclosure)",
+      "evidence": {
+        "id": "RESERVES",
+        "check": "fetched",
+        "status": "fail",
+        "detail": "Could not read WRESBAL: download failed after 3 attempts: HTTP 403"
+      }
+    },
+    {
+      "id": "DATA_PROBLEM-2f468cfcfc",
+      "type": "DATA_PROBLEM",
+      "severity": "urgent",
+      "title": "Data problem: CURRENCY",
+      "what_happened": "Could not read WCURCIR: download failed after 3 attempts: HTTP 403",
+      "what_the_rule_says": "Stale inputs are disclosed; monthly payments of an allowance already fixed continue; no first issuance occurs without a verified target (Ch. 7).",
+      "who_decides": "Inspector general (inputs); money authority (disclosure)",
+      "evidence": {
+        "id": "CURRENCY",
+        "check": "fetched",
+        "status": "fail",
+        "detail": "Could not read WCURCIR: download failed after 3 attempts: HTTP 403"
       }
     },
     {
@@ -3277,12 +1226,12 @@
       {
         "name": "ledger-chain",
         "status": "ok",
-        "detail": "74 entries; head 9e294c3392e6718e…"
+        "detail": "75 entries; head 4370f15bdf880c90…"
       },
       {
         "name": "input-fingerprints",
         "status": "ok",
-        "detail": "28 raw files match the ledger"
+        "detail": "23 raw files match the ledger"
       },
       {
         "name": "rule-fingerprint",
@@ -3307,7 +1256,7 @@
       "group": "Sensors",
       "name": "Price sensor — CPI-U",
       "job": "Fetch the BLS consumer price index; fingerprint it; never alter it.",
-      "status": "ok"
+      "status": "fail"
     },
     {
       "tier": 1,
@@ -3321,14 +1270,14 @@
       "group": "Sensors",
       "name": "Vintage sensor",
       "job": "Fetch the rule inputs as published ON each computation date (ALFRED), so revisions never change a reading.",
-      "status": "ok"
+      "status": "info"
     },
     {
       "tier": 1,
       "group": "Sensors",
       "name": "Growth sensor — real GDP",
       "job": "Fetch BEA annual real GDP for the ten-year trend.",
-      "status": "ok"
+      "status": "fail"
     },
     {
       "tier": 1,
@@ -3342,49 +1291,49 @@
       "group": "Sensors",
       "name": "Domestic sensors",
       "job": "10-year yield, bank credit, St. Louis and Chicago stress indexes.",
-      "status": "ok"
+      "status": "fail"
     },
     {
       "tier": 1,
       "group": "Sensors",
       "name": "Plumbing and expectations sensors",
       "job": "SOFR, reserve rate, reserves, Treasury cash, reverse repo, inflation expectations, median CPI, unemployment.",
-      "status": "ok"
+      "status": "fail"
     },
     {
       "tier": 1,
       "group": "Integrity",
       "name": "Freshness checker",
       "job": "Flag missing or stale inputs; disclose, never fill.",
-      "status": "ok"
+      "status": "fail"
     },
     {
       "tier": 1,
       "group": "Integrity",
       "name": "Index-agreement checker",
       "job": "Flag when CPI-U and PCE 12-month changes differ by more than 1.5 points.",
-      "status": "warn"
+      "status": "fail"
     },
     {
       "tier": 2,
       "group": "Calculators",
       "name": "Calculator A (JavaScript)",
       "job": "Apply the rule with direct arithmetic.",
-      "status": "ok"
+      "status": "info"
     },
     {
       "tier": 2,
       "group": "Calculators",
       "name": "Calculator B (JavaScript)",
       "job": "Apply the rule by a different arithmetic route.",
-      "status": "ok"
+      "status": "info"
     },
     {
       "tier": 2,
       "group": "Calculators",
       "name": "Calculator C (Python)",
       "job": "Re-read the raw files and apply the rule in high-precision decimals.",
-      "status": "ok"
+      "status": "info"
     },
     {
       "tier": 2,
@@ -3398,7 +1347,7 @@
       "group": "Calculators",
       "name": "Consensus keeper",
       "job": "Publish only if every calculator that runs agrees (at least two); flag any that could not run.",
-      "status": "ok"
+      "status": "info"
     },
     {
       "tier": 3,
@@ -3489,14 +1438,14 @@
       "group": "Human gates",
       "name": "Decision-packet clerk",
       "job": "Turn anything that needs a person into a packet; open a GitHub issue.",
-      "status": "warn"
+      "status": "fail"
     },
     {
       "tier": 6,
       "group": "Executors",
       "name": "Executor (shadow)",
       "job": "Write the instruction the rule authorizes; refuse anything else; execute nothing.",
-      "status": "ok"
+      "status": "warn"
     },
     {
       "tier": 7,
@@ -3517,7 +1466,7 @@
       "group": "Reporters",
       "name": "Head-to-head analyst",
       "job": "Put the rule and today's Fed side by side: goals, money, costs.",
-      "status": "ok"
+      "status": "warn"
     }
   ],
   "sources": [
@@ -3528,13 +1477,10 @@
       "title": "Consumer Price Index for All Urban Consumers (CPI-U), all items, seasonally adjusted",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=1998-01-01",
       "file": "data/inputs/CPI.csv",
-      "sha256": "1a1ab4e94a37350c89d7eb0e15cef250c15d01e463565b5b9902677e9072857a",
-      "last": {
-        "date": "2026-11-01",
-        "value": 337.196
-      },
-      "ok": true,
-      "error": null
+      "sha256": null,
+      "last": null,
+      "ok": false,
+      "error": "download failed after 3 attempts: HTTP 403"
     },
     {
       "id": "PCE",
@@ -3558,13 +1504,10 @@
       "title": "Real gross domestic product, annual",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPCA&cosd=1980-01-01",
       "file": "data/inputs/GDP.csv",
-      "sha256": "eb9a798ecd2da13423fd195cb6e247b101126cfa030a763331a8c0b8f50f5244",
-      "last": {
-        "date": "2025-01-01",
-        "value": 23943.305
-      },
-      "ok": true,
-      "error": null
+      "sha256": null,
+      "last": null,
+      "ok": false,
+      "error": "download failed after 3 attempts: HTTP 403"
     },
     {
       "id": "SWAPS",
@@ -3648,10 +1591,10 @@
       "title": "10-year Treasury constant-maturity yield",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2019-01-01",
       "file": "data/inputs/TEN_YEAR.csv",
-      "sha256": "d1b0de8d823e21bffbf025ab4ff740dbce21f9ea404e89928c338155eb54fb7d",
+      "sha256": "595437911c6075a9e91141fb7b4f948264eb8618c0901a2b48fd21b4b1d66c75",
       "last": {
-        "date": "2026-12-16",
-        "value": 4.9
+        "date": "2026-12-17",
+        "value": 4.99
       },
       "ok": true,
       "error": null
@@ -3678,13 +1621,10 @@
       "title": "National Financial Conditions Index (0 = average; above 0 = tighter than average)",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2007-01-01",
       "file": "data/inputs/STRESS_CHI.csv",
-      "sha256": "89dec17f4838db6c7f7dbff3b0891cf0fb8e1a66e4ffd7068f74cd0addc7d0ca",
-      "last": {
-        "date": "2026-12-11",
-        "value": -0.433
-      },
-      "ok": true,
-      "error": null
+      "sha256": null,
+      "last": null,
+      "ok": false,
+      "error": "download failed after 3 attempts: HTTP 403"
     },
     {
       "id": "BANK_CREDIT",
@@ -3693,10 +1633,10 @@
       "title": "Loans and leases in bank credit, all commercial banks",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TOTLL&cosd=2007-01-01",
       "file": "data/inputs/BANK_CREDIT.csv",
-      "sha256": "53f35cc91937f32e0ba505c9f360d0895bc668798d85758dc62c82e886f02531",
+      "sha256": "ab04e154dbba94d5349c98999d39053ac6f1df240407ed1afda30d4b70361e2b",
       "last": {
-        "date": "2026-12-02",
-        "value": 14311.7429
+        "date": "2026-12-09",
+        "value": 14344.5328
       },
       "ok": true,
       "error": null
@@ -3723,9 +1663,9 @@
       "title": "Interest rate the Fed pays on bank reserves (IORB)",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2021-07-01",
       "file": "data/inputs/IORB.csv",
-      "sha256": "4956d3e45f31def1f46feea5275ea9869694700347b8daedd2432ccb20d1fe07",
+      "sha256": "f93dd8170abf733c0d02b530408ee80112441f77ba52c499bb9410c18cfc5c1a",
       "last": {
-        "date": "2026-12-18",
+        "date": "2026-12-21",
         "value": 4.15
       },
       "ok": true,
@@ -3738,13 +1678,10 @@
       "title": "Bank reserve balances at the Federal Reserve, week average",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL&cosd=2002-12-01",
       "file": "data/inputs/RESERVES.csv",
-      "sha256": "efef6c8f86509734ab36726f60fbfe7f23722eb0d8b959dd4c7952f1bee53f3f",
-      "last": {
-        "date": "2026-12-16",
-        "value": 2995713
-      },
-      "ok": true,
-      "error": null
+      "sha256": null,
+      "last": null,
+      "ok": false,
+      "error": "download failed after 3 attempts: HTTP 403"
     },
     {
       "id": "TGA",
@@ -3768,10 +1705,10 @@
       "title": "Overnight reverse repo with the Fed (cash parked by money funds)",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD&cosd=2019-01-01",
       "file": "data/inputs/ON_RRP.csv",
-      "sha256": "c9d2029f85d04adef95cabf62972bf6bed60f6585c25a296b0f6b43e3e610005",
+      "sha256": "3c118eb5c79d4695b974acec3d64be587f90eaf77b8db9b7cd16d4945154c5b4",
       "last": {
-        "date": "2026-12-17",
-        "value": 19.502
+        "date": "2026-12-18",
+        "value": 0.468
       },
       "ok": true,
       "error": null
@@ -3783,9 +1720,9 @@
       "title": "Market inflation expectation for the five years starting five years from now",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T5YIFR&cosd=2003-01-01",
       "file": "data/inputs/EXPECT_5Y5Y.csv",
-      "sha256": "95e579852f0c616bc2837ac4ba7f7f7e02c51f25d166683b113cca68b0d9c858",
+      "sha256": "4f89e4f0c9e5e02a987835eb527cdb72b2dd9fe7d35923a3f6572f7f2da6eb85",
       "last": {
-        "date": "2026-12-17",
+        "date": "2026-12-18",
         "value": 2.15
       },
       "ok": true,
@@ -3798,10 +1735,10 @@
       "title": "Households' expected inflation over the next year",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MICH&cosd=2007-01-01",
       "file": "data/inputs/EXPECT_MICH.csv",
-      "sha256": "cde358870d6942d9d0662600ac96f7c1c18c556246b684cddb0197126ceb1a9a",
+      "sha256": "66c164d9c85625808c164133c0eeb91012f9f8c1b8792f90ebd78588f42eb8a6",
       "last": {
-        "date": "2026-10-01",
-        "value": 4.7
+        "date": "2026-11-01",
+        "value": 3.7
       },
       "ok": true,
       "error": null
@@ -3858,13 +1795,10 @@
       "title": "Currency in circulation (Wednesday level)",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WCURCIR&cosd=2003-01-01",
       "file": "data/inputs/CURRENCY.csv",
-      "sha256": "53445cee7ff52e10e2114c673a840de27ac6447d539c2b67828ba0db096a1768",
-      "last": {
-        "date": "2026-12-16",
-        "value": 2524291
-      },
-      "ok": true,
-      "error": null
+      "sha256": null,
+      "last": null,
+      "ok": false,
+      "error": "download failed after 3 attempts: HTTP 403"
     },
     {
       "id": "NGDP",
@@ -3944,598 +1878,17 @@
   ],
   "report": {
     "source": "template",
-    "reason": "Reporter error: Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci9MBzZQyzwva58JdLgJZ\"}",
+    "reason": "Reporter error: Anthropic API HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiBFfiHChYHiiPASsiAA1\"}",
     "model": "claude-haiku-5-5",
-    "headline": "Rule allows 2.23% path growth for 2026-Q3; brake off",
+    "headline": "Shadow run waiting for its first completed quarter",
     "paragraphs": [
-      "For 2026-Q3, the rule measured prices 0.47 log points above its flat target and long-run real growth of 2.47% a year. So it would let the path for public money grow at 2.23% a year. Three separately written calculators agreed.",
-      "The brake is off. Brake not needed. The next computation, for 2026-Q4, is due on 2027-02-15.",
+      "The live shadow run has no completed quarter yet.",
+      "The brake is off. No live readings.",
       "Global dollar watch: calm. Home financial stress: calm. This is an unofficial shadow run: nothing is executed, and no dollar issuance figure is published."
     ]
   },
   "head_to_head": {
-    "available": true,
-    "as_of": "2026-10-01",
-    "caveat": "Side-by-side comparison of the rule and today's Federal Reserve. Published figures are audited numbers with their sources; other figures are computed each run from the stored public data. This compares what the Fed did with what the rule's formula would have said, not outcomes: had the rule been in charge, the economy would have behaved differently.",
-    "goals": {
-      "fed": "Its goal is prices rising 2% a year, measured by PCE prices (a goal it adopted in January 2012). At that pace prices double about every 35 years.",
-      "rule": "A flat price level: a dollar that buys about the same decades from now. Untested."
-    },
-    "now": {
-      "rule_allowed_pct": 2.23,
-      "rule_quarter": "2026-Q3",
-      "rule_brake": "off",
-      "fed_base_growth_12m_pct": 1.8,
-      "fed_base_as_of": "2026-10-01",
-      "prices_12m_pct": 3.8,
-      "prices_as_of": "2026-10-01",
-      "fed_rate_on_reserves_pct": 4.15,
-      "deferred_asset_b": 230,
-      "deferred_as_of": "2026-12-16"
-    },
-    "starts": [
-      {
-        "start": "2000-01-01",
-        "dollar_now_cents": 50,
-        "fed_target_dollar_cents": 59,
-        "rule_target_dollar_cents": 100,
-        "prices_vs_fed_target_pct": 7.1,
-        "prices_vs_flat_pct": 81.9,
-        "years": 26.7
-      },
-      {
-        "start": "2008-01-01",
-        "dollar_now_cents": 63,
-        "fed_target_dollar_cents": 69,
-        "rule_target_dollar_cents": 100,
-        "prices_vs_fed_target_pct": 3.8,
-        "prices_vs_flat_pct": 50.4,
-        "years": 18.7
-      },
-      {
-        "start": "2020-01-01",
-        "dollar_now_cents": 77,
-        "fed_target_dollar_cents": 87,
-        "rule_target_dollar_cents": 100,
-        "prices_vs_fed_target_pct": 11.1,
-        "prices_vs_flat_pct": 27,
-        "years": 6.7
-      }
-    ],
-    "price_series": [
-      {
-        "year": 2000,
-        "through": "2000-12",
-        "actual": 102.2,
-        "fed_target_path": 101.8,
-        "rule_target": 100
-      },
-      {
-        "year": 2001,
-        "through": "2001-12",
-        "actual": 103.3,
-        "fed_target_path": 103.9,
-        "rule_target": 100
-      },
-      {
-        "year": 2002,
-        "through": "2002-12",
-        "actual": 105.5,
-        "fed_target_path": 105.9,
-        "rule_target": 100
-      },
-      {
-        "year": 2003,
-        "through": "2003-12",
-        "actual": 107.7,
-        "fed_target_path": 108.1,
-        "rule_target": 100
-      },
-      {
-        "year": 2004,
-        "through": "2004-12",
-        "actual": 110.7,
-        "fed_target_path": 110.2,
-        "rule_target": 100
-      },
-      {
-        "year": 2005,
-        "through": "2005-12",
-        "actual": 113.9,
-        "fed_target_path": 112.4,
-        "rule_target": 100
-      },
-      {
-        "year": 2006,
-        "through": "2006-12",
-        "actual": 116.5,
-        "fed_target_path": 114.7,
-        "rule_target": 100
-      },
-      {
-        "year": 2007,
-        "through": "2007-12",
-        "actual": 120.6,
-        "fed_target_path": 117,
-        "rule_target": 100
-      },
-      {
-        "year": 2008,
-        "through": "2008-12",
-        "actual": 120.7,
-        "fed_target_path": 119.3,
-        "rule_target": 100
-      },
-      {
-        "year": 2009,
-        "through": "2009-12",
-        "actual": 123.3,
-        "fed_target_path": 121.7,
-        "rule_target": 100
-      },
-      {
-        "year": 2010,
-        "through": "2010-12",
-        "actual": 125.1,
-        "fed_target_path": 124.1,
-        "rule_target": 100
-      },
-      {
-        "year": 2011,
-        "through": "2011-12",
-        "actual": 128.3,
-        "fed_target_path": 126.6,
-        "rule_target": 100
-      },
-      {
-        "year": 2012,
-        "through": "2012-12",
-        "actual": 130.3,
-        "fed_target_path": 129.1,
-        "rule_target": 100
-      },
-      {
-        "year": 2013,
-        "through": "2013-12",
-        "actual": 132.1,
-        "fed_target_path": 131.7,
-        "rule_target": 100
-      },
-      {
-        "year": 2014,
-        "through": "2014-12",
-        "actual": 133.1,
-        "fed_target_path": 134.4,
-        "rule_target": 100
-      },
-      {
-        "year": 2015,
-        "through": "2015-12",
-        "actual": 133.6,
-        "fed_target_path": 137,
-        "rule_target": 100
-      },
-      {
-        "year": 2016,
-        "through": "2016-12",
-        "actual": 135.8,
-        "fed_target_path": 139.8,
-        "rule_target": 100
-      },
-      {
-        "year": 2017,
-        "through": "2017-12",
-        "actual": 138.2,
-        "fed_target_path": 142.6,
-        "rule_target": 100
-      },
-      {
-        "year": 2018,
-        "through": "2018-12",
-        "actual": 140.8,
-        "fed_target_path": 145.4,
-        "rule_target": 100
-      },
-      {
-        "year": 2019,
-        "through": "2019-12",
-        "actual": 143,
-        "fed_target_path": 148.3,
-        "rule_target": 100
-      },
-      {
-        "year": 2020,
-        "through": "2020-12",
-        "actual": 144.9,
-        "fed_target_path": 151.3,
-        "rule_target": 100
-      },
-      {
-        "year": 2021,
-        "through": "2021-12",
-        "actual": 153.6,
-        "fed_target_path": 154.3,
-        "rule_target": 100
-      },
-      {
-        "year": 2022,
-        "through": "2022-12",
-        "actual": 162.2,
-        "fed_target_path": 157.4,
-        "rule_target": 100
-      },
-      {
-        "year": 2023,
-        "through": "2023-12",
-        "actual": 166.9,
-        "fed_target_path": 160.6,
-        "rule_target": 100
-      },
-      {
-        "year": 2024,
-        "through": "2024-12",
-        "actual": 171.3,
-        "fed_target_path": 163.8,
-        "rule_target": 100
-      },
-      {
-        "year": 2025,
-        "through": "2025-12",
-        "actual": 176.1,
-        "fed_target_path": 167.1,
-        "rule_target": 100
-      },
-      {
-        "year": 2026,
-        "through": "2026-10",
-        "actual": 181.9,
-        "fed_target_path": 169.8,
-        "rule_target": 100
-      }
-    ],
-    "money": [
-      {
-        "year": 2000,
-        "fed_base_growth_pct": -2.3,
-        "rule_allowed_pct": 2.72,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 3.6
-      },
-      {
-        "year": 2001,
-        "fed_base_growth_pct": 8.8,
-        "rule_allowed_pct": 1.74,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 3.98
-      },
-      {
-        "year": 2002,
-        "fed_base_growth_pct": 7.4,
-        "rule_allowed_pct": 1.13,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 3.84
-      },
-      {
-        "year": 2003,
-        "fed_base_growth_pct": 5.7,
-        "rule_allowed_pct": 0.04,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 6.47
-      },
-      {
-        "year": 2004,
-        "fed_base_growth_pct": 5,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 2.59
-      },
-      {
-        "year": 2005,
-        "fed_base_growth_pct": 3.5,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 2.61
-      },
-      {
-        "year": 2006,
-        "fed_base_growth_pct": 2.9,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 1.99
-      },
-      {
-        "year": 2007,
-        "fed_base_growth_pct": 1.3,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 3.3
-      },
-      {
-        "year": 2008,
-        "fed_base_growth_pct": 99,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 1.12
-      },
-      {
-        "year": 2009,
-        "fed_base_growth_pct": 21.6,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 7.41
-      },
-      {
-        "year": 2010,
-        "fed_base_growth_pct": -0.5,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 2.23
-      },
-      {
-        "year": 2011,
-        "fed_base_growth_pct": 29.9,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 0.4
-      },
-      {
-        "year": 2012,
-        "fed_base_growth_pct": 2.1,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 1.12
-      },
-      {
-        "year": 2013,
-        "fed_base_growth_pct": 38.9,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 2.69
-      },
-      {
-        "year": 2014,
-        "fed_base_growth_pct": 5.8,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 1.12
-      },
-      {
-        "year": 2015,
-        "fed_base_growth_pct": -2.5,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 1.51
-      },
-      {
-        "year": 2016,
-        "fed_base_growth_pct": -7.9,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 2.27
-      },
-      {
-        "year": 2017,
-        "fed_base_growth_pct": 9,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 2.42
-      },
-      {
-        "year": 2018,
-        "fed_base_growth_pct": -11.7,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 1
-      },
-      {
-        "year": 2019,
-        "fed_base_growth_pct": 0.8,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 4.08
-      },
-      {
-        "year": 2020,
-        "fed_base_growth_pct": 51.9,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 5.46
-      },
-      {
-        "year": 2021,
-        "fed_base_growth_pct": 23.2,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 1.43
-      },
-      {
-        "year": 2022,
-        "fed_base_growth_pct": -15.7,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": -0.72
-      },
-      {
-        "year": 2023,
-        "fed_base_growth_pct": 7.8,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 4.35
-      },
-      {
-        "year": 2024,
-        "fed_base_growth_pct": -3.8,
-        "rule_allowed_pct": 0,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 3.35
-      },
-      {
-        "year": 2025,
-        "fed_base_growth_pct": -4.1,
-        "rule_allowed_pct": null,
-        "friedman_k_pct": 3,
-        "pop_plus_productivity_pct": 2.83
-      }
-    ],
-    "money_summary": {
-      "fed": {
-        "average_pct": 10.6,
-        "largest_pct": 99,
-        "smallest_pct": -15.7,
-        "swing_sd": 23.5
-      },
-      "rule": {
-        "average_pct": 0.23,
-        "largest_pct": 2.72,
-        "smallest_pct": 0,
-        "swing_sd": 0.66
-      }
-    },
-    "targets": [
-      {
-        "rule": "Flat price level (this book)",
-        "largest_gap_lp": 59.8,
-        "largest_gap_pct": 81.9
-      },
-      {
-        "rule": "Prices rising 2% a year (the Fed’s target)",
-        "largest_gap_lp": 6.8,
-        "largest_gap_pct": 7.1
-      },
-      {
-        "rule": "Total spending growing 4% a year (a nominal-GDP path)",
-        "largest_gap_lp": 15.6,
-        "largest_gap_pct": 16.9
-      }
-    ],
-    "costs": [
-      {
-        "year": 2008,
-        "interest_to_banks_estimate_b": 0.9,
-        "inflation_on_cash_b": -0.2
-      },
-      {
-        "year": 2009,
-        "interest_to_banks_estimate_b": 2.2,
-        "inflation_on_cash_b": 25
-      },
-      {
-        "year": 2010,
-        "interest_to_banks_estimate_b": 2.7,
-        "inflation_on_cash_b": 13.4
-      },
-      {
-        "year": 2011,
-        "interest_to_banks_estimate_b": 3.7,
-        "inflation_on_cash_b": 30.1
-      },
-      {
-        "year": 2012,
-        "interest_to_banks_estimate_b": 3.8,
-        "inflation_on_cash_b": 18.9
-      },
-      {
-        "year": 2013,
-        "interest_to_banks_estimate_b": 5.1,
-        "inflation_on_cash_b": 17.6
-      },
-      {
-        "year": 2014,
-        "interest_to_banks_estimate_b": 6.7,
-        "inflation_on_cash_b": 8.1
-      },
-      {
-        "year": 2015,
-        "interest_to_banks_estimate_b": 6.7,
-        "inflation_on_cash_b": 8.6
-      },
-      {
-        "year": 2016,
-        "interest_to_banks_estimate_b": 11.7,
-        "inflation_on_cash_b": 29.2
-      },
-      {
-        "year": 2017,
-        "interest_to_banks_estimate_b": 24.7,
-        "inflation_on_cash_b": 32.1
-      },
-      {
-        "year": 2018,
-        "interest_to_banks_estimate_b": 36.6,
-        "inflation_on_cash_b": 32.3
-      },
-      {
-        "year": 2019,
-        "interest_to_banks_estimate_b": 33.5,
-        "inflation_on_cash_b": 39.7
-      },
-      {
-        "year": 2020,
-        "interest_to_banks_estimate_b": 7.6,
-        "inflation_on_cash_b": 23.8
-      },
-      {
-        "year": 2021,
-        "interest_to_banks_estimate_b": 5,
-        "inflation_on_cash_b": 149.3
-      },
-      {
-        "year": 2022,
-        "interest_to_banks_estimate_b": 55.2,
-        "inflation_on_cash_b": 143
-      },
-      {
-        "year": 2023,
-        "interest_to_banks_estimate_b": 165.1,
-        "inflation_on_cash_b": 76.4
-      },
-      {
-        "year": 2024,
-        "interest_to_banks_estimate_b": 176.2,
-        "inflation_on_cash_b": 67.2
-      },
-      {
-        "year": 2025,
-        "interest_to_banks_estimate_b": 139.5,
-        "inflation_on_cash_b": 62.7
-      },
-      {
-        "year": 2026,
-        "interest_to_banks_estimate_b": 107.1,
-        "inflation_on_cash_b": null
-      }
-    ],
-    "published": {
-      "source": "Federal Reserve Banks, Combined Financial Statements as of and for the Years Ended December 31, 2025 and 2024 (audited by KPMG), pp. 3-5",
-      "url": "https://www.federalreserve.gov/aboutthefed/files/combinedfinstmt2025.pdf",
-      "year": "2025",
-      "interest_income": 155.299,
-      "interest_paid_deposits": 147.662,
-      "interest_paid_reverse_repo": 19.719,
-      "operating_expenses": 9.8,
-      "board_and_currency": 2.702,
-      "cfpb": 0.245,
-      "dividends": 1.688,
-      "net_loss": 18.747,
-      "deferred_asset_end": 243.481,
-      "previous": {
-        "interest_income": 158.756,
-        "interest_paid_deposits": 186.478,
-        "interest_paid_reverse_repo": 40.288,
-        "operating_expenses": 9.894,
-        "board_and_currency": 2.68,
-        "cfpb": 0.663,
-        "dividends": 1.623,
-        "net_loss": 77.606,
-        "deferred_asset_end": 215.955
-      }
-    },
-    "rule_costs": {
-      "ai_per_run_usd": null,
-      "ai_per_month_usd": null,
-      "ai_tokens_last_run": null,
-      "compute": "GitHub Actions runs public projects free.",
-      "not_estimated": "Running a full money authority (payments, custody, audits, staff) has not been estimated. The book lists those costs in Chapter 9: interest on Stabilization Bills when the brake is on, custody fees, the cost of the switch, possibly dearer credit, and any losses on emergency loans."
-    }
+    "available": false,
+    "reason": "comparison data unavailable"
   }
 }

@@ -1,16 +1,77 @@
 [
   {
-    "id": "INDEX_DISAGREEMENT-fb7aae51ed",
-    "type": "INDEX_DISAGREEMENT",
-    "severity": "review",
-    "title": "Price indexes disagree by undefined percentage points (undefined)",
-    "what_happened": "Not enough history for a 12-month comparison",
-    "what_the_rule_says": "The average still governs, the gap is published, and an inspector general reviews both series (Ch. 7).",
-    "who_decides": "Inspector general",
+    "id": "DATA_PROBLEM-ad4a611df3",
+    "type": "DATA_PROBLEM",
+    "severity": "urgent",
+    "title": "Data problem: CPI",
+    "what_happened": "Could not read CPIAUCSL: download failed after 3 attempts: HTTP 403",
+    "what_the_rule_says": "Stale inputs are disclosed; monthly payments of an allowance already fixed continue; no first issuance occurs without a verified target (Ch. 7).",
+    "who_decides": "Inspector general (inputs); money authority (disclosure)",
     "evidence": {
-      "check": "index-agreement",
-      "status": "warn",
-      "detail": "Not enough history for a 12-month comparison"
+      "id": "CPI",
+      "check": "fetched",
+      "status": "fail",
+      "detail": "Could not read CPIAUCSL: download failed after 3 attempts: HTTP 403"
+    }
+  },
+  {
+    "id": "DATA_PROBLEM-8d65131d1a",
+    "type": "DATA_PROBLEM",
+    "severity": "urgent",
+    "title": "Data problem: GDP",
+    "what_happened": "Could not read GDPCA: download failed after 3 attempts: HTTP 403",
+    "what_the_rule_says": "Stale inputs are disclosed; monthly payments of an allowance already fixed continue; no first issuance occurs without a verified target (Ch. 7).",
+    "who_decides": "Inspector general (inputs); money authority (disclosure)",
+    "evidence": {
+      "id": "GDP",
+      "check": "fetched",
+      "status": "fail",
+      "detail": "Could not read GDPCA: download failed after 3 attempts: HTTP 403"
+    }
+  },
+  {
+    "id": "DATA_PROBLEM-949ebd7284",
+    "type": "DATA_PROBLEM",
+    "severity": "urgent",
+    "title": "Data problem: STRESS_CHI",
+    "what_happened": "Could not read NFCI: download failed after 3 attempts: HTTP 403",
+    "what_the_rule_says": "Stale inputs are disclosed; monthly payments of an allowance already fixed continue; no first issuance occurs without a verified target (Ch. 7).",
+    "who_decides": "Inspector general (inputs); money authority (disclosure)",
+    "evidence": {
+      "id": "STRESS_CHI",
+      "check": "fetched",
+      "status": "fail",
+      "detail": "Could not read NFCI: download failed after 3 attempts: HTTP 403"
+    }
+  },
+  {
+    "id": "DATA_PROBLEM-8624aabf42",
+    "type": "DATA_PROBLEM",
+    "severity": "urgent",
+    "title": "Data problem: RESERVES",
+    "what_happened": "Could not read WRESBAL: download failed after 3 attempts: HTTP 403",
+    "what_the_rule_says": "Stale inputs are disclosed; monthly payments of an allowance already fixed continue; no first issuance occurs without a verified target (Ch. 7).",
+    "who_decides": "Inspector general (inputs); money authority (disclosure)",
+    "evidence": {
+      "id": "RESERVES",
+      "check": "fetched",
+      "status": "fail",
+      "detail": "Could not read WRESBAL: download failed after 3 attempts: HTTP 403"
+    }
+  },
+  {
+    "id": "DATA_PROBLEM-2f468cfcfc",
+    "type": "DATA_PROBLEM",
+    "severity": "urgent",
+    "title": "Data problem: CURRENCY",
+    "what_happened": "Could not read WCURCIR: download failed after 3 attempts: HTTP 403",
+    "what_the_rule_says": "Stale inputs are disclosed; monthly payments of an allowance already fixed continue; no first issuance occurs without a verified target (Ch. 7).",
+    "who_decides": "Inspector general (inputs); money authority (disclosure)",
+    "evidence": {
+      "id": "CURRENCY",
+      "check": "fetched",
+      "status": "fail",
+      "detail": "Could not read WCURCIR: download failed after 3 attempts: HTTP 403"
     }
   },
   {
